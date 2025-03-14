@@ -41,5 +41,16 @@
       "String",
       "Two Pointers"
     ]
+  },
+  {
+    "id": 231,
+    "title": "Power of Two",
+    "title_slug": "power-of-two",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Math",
+      "Recursion"
+    ]
   }
 ]
