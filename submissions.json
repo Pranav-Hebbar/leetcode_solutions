@@ -104,5 +104,16 @@
       "Math",
       "Recursion"
     ]
+  },
+  {
+    "id": 342,
+    "title": "Power of Four",
+    "title_slug": "power-of-four",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Math",
+      "Recursion"
+    ]
   }
 ]
