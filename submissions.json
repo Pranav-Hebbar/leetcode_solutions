@@ -33,6 +33,17 @@
     ]
   },
   {
+    "id": 69,
+    "title": "Sqrt(x)",
+    "title_slug": "sqrtx",
+    "difficulty": "Easy",
+    "skills": [
+      "Binary Search",
+      "Math",
+      "Newton's Method"
+    ]
+  },
+  {
     "id": 125,
     "title": "Valid Palindrome",
     "title_slug": "valid-palindrome",
