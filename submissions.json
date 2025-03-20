@@ -237,5 +237,14 @@
       "Memoization",
       "Recursion"
     ]
+  },
+  {
+    "id": 520,
+    "title": "Detect Capital",
+    "title_slug": "detect-capital",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
   }
 ]
