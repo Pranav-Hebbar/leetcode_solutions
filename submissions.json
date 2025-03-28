@@ -249,6 +249,17 @@
     ]
   },
   {
+    "id": 415,
+    "title": "Add Strings",
+    "title_slug": "add-strings",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 434,
     "title": "Number of Segments in a String",
     "title_slug": "number-of-segments-in-a-string",
