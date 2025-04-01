@@ -326,5 +326,14 @@
     "skills": [
       "String"
     ]
+  },
+  {
+    "id": 551,
+    "title": "Student Attendance Record I",
+    "title_slug": "student-attendance-record-i",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
   }
 ]
