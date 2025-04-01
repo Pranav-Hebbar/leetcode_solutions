@@ -279,6 +279,15 @@
     ]
   },
   {
+    "id": 492,
+    "title": "Construct the Rectangle",
+    "title_slug": "construct-the-rectangle",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 504,
     "title": "Base 7",
     "title_slug": "base-7",
