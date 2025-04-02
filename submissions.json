@@ -279,6 +279,18 @@
     ]
   },
   {
+    "id": 459,
+    "title": "Repeated Substring Pattern",
+    "title_slug": "repeated-substring-pattern",
+    "difficulty": "Easy",
+    "skills": [
+      "Knuth–Morris–Pratt Algorithm",
+      "String",
+      "String Matching",
+      "Z Algorithm"
+    ]
+  },
+  {
     "id": 492,
     "title": "Construct the Rectangle",
     "title_slug": "construct-the-rectangle",
