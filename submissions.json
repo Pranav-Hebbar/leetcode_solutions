@@ -95,6 +95,16 @@
     ]
   },
   {
+    "id": 136,
+    "title": "Single Number",
+    "title_slug": "single-number",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 191,
     "title": "Number of 1 Bits",
     "title_slug": "number-of-1-bits",
