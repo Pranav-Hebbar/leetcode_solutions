@@ -424,5 +424,16 @@
       "String",
       "Two Pointers"
     ]
+  },
+  {
+    "id": 2149,
+    "title": "Rearrange Array Elements by Sign",
+    "title_slug": "rearrange-array-elements-by-sign",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Simulation",
+      "Two Pointers"
+    ]
   }
 ]
