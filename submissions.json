@@ -426,6 +426,16 @@
     ]
   },
   {
+    "id": 704,
+    "title": "Binary Search",
+    "title_slug": "binary-search",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  {
     "id": 2149,
     "title": "Rearrange Array Elements by Sign",
     "title_slug": "rearrange-array-elements-by-sign",
