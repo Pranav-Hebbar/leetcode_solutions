@@ -447,6 +447,16 @@
     ]
   },
   {
+    "id": 540,
+    "title": "Single Element in a Sorted Array",
+    "title_slug": "single-element-in-a-sorted-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  {
     "id": 551,
     "title": "Student Attendance Record I",
     "title_slug": "student-attendance-record-i",
