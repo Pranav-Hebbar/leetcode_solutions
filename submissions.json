@@ -386,6 +386,19 @@
     ]
   },
   {
+    "id": 455,
+    "title": "Assign Cookies",
+    "title_slug": "assign-cookies",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Quicksort",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 459,
     "title": "Repeated Substring Pattern",
     "title_slug": "repeated-substring-pattern",
