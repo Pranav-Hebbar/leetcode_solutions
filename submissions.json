@@ -115,6 +115,19 @@
     ]
   },
   {
+    "id": 75,
+    "title": "Sort Colors",
+    "title_slug": "sort-colors",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Bubble Sort",
+      "Quicksort",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 81,
     "title": "Search in Rotated Sorted Array II",
     "title_slug": "search-in-rotated-sorted-array-ii",
