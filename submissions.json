@@ -210,6 +210,19 @@
     ]
   },
   {
+    "id": 164,
+    "title": "Maximum Gap",
+    "title_slug": "maximum-gap",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Bucket Sort",
+      "Pigeonhole Principle",
+      "Radix Sort",
+      "Sorting"
+    ]
+  },
+  {
     "id": 169,
     "title": "Majority Element",
     "title_slug": "majority-element",
