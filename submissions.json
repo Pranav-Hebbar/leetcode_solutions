@@ -458,6 +458,18 @@
     ]
   },
   {
+    "id": 389,
+    "title": "Find the Difference",
+    "title_slug": "find-the-difference",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 405,
     "title": "Convert a Number to Hexadecimal",
     "title_slug": "convert-a-number-to-hexadecimal",
