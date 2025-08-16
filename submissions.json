@@ -715,6 +715,16 @@
     ]
   },
   {
+    "id": 1323,
+    "title": "Maximum 69 Number",
+    "title_slug": "maximum-69-number",
+    "difficulty": "Easy",
+    "skills": [
+      "Greedy",
+      "Math"
+    ]
+  },
+  {
     "id": 1903,
     "title": "Largest Odd Number in String",
     "title_slug": "largest-odd-number-in-string",
