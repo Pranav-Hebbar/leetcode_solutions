@@ -777,6 +777,17 @@
     ]
   },
   {
+    "id": 2064,
+    "title": "Minimized Maximum of Products Distributed to Any Store",
+    "title_slug": "minimized-maximum-of-products-distributed-to-any-store",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Greedy"
+    ]
+  },
+  {
     "id": 2149,
     "title": "Rearrange Array Elements by Sign",
     "title_slug": "rearrange-array-elements-by-sign",
