@@ -726,6 +726,16 @@
     ]
   },
   {
+    "id": 875,
+    "title": "Koko Eating Bananas",
+    "title_slug": "koko-eating-bananas",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  {
     "id": 1323,
     "title": "Maximum 69 Number",
     "title_slug": "maximum-69-number",
