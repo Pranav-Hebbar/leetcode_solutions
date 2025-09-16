@@ -791,6 +791,17 @@
     ]
   },
   {
+    "id": 1037,
+    "title": "Valid Boomerang",
+    "title_slug": "valid-boomerang",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Geometry",
+      "Math"
+    ]
+  },
+  {
     "id": 1283,
     "title": "Find the Smallest Divisor Given a Threshold",
     "title_slug": "find-the-smallest-divisor-given-a-threshold",
