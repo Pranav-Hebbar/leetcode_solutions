@@ -847,6 +847,16 @@
     ]
   },
   {
+    "id": 876,
+    "title": "Middle of the Linked List",
+    "title_slug": "middle-of-the-linked-list",
+    "difficulty": "Easy",
+    "skills": [
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 1011,
     "title": "Capacity To Ship Packages Within D Days",
     "title_slug": "capacity-to-ship-packages-within-d-days",
