@@ -1099,6 +1099,16 @@
     ]
   },
   {
+    "id": 2180,
+    "title": "Count Integers With Even Digit Sum",
+    "title_slug": "count-integers-with-even-digit-sum",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Simulation"
+    ]
+  },
+  {
     "id": 3005,
     "title": "Count Elements With Maximum Frequency",
     "title_slug": "count-elements-with-maximum-frequency",
