@@ -1109,6 +1109,15 @@
     ]
   },
   {
+    "id": 2544,
+    "title": "Alternating Digit Sum",
+    "title_slug": "alternating-digit-sum",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 3005,
     "title": "Count Elements With Maximum Frequency",
     "title_slug": "count-elements-with-maximum-frequency",
