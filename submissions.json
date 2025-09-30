@@ -1067,6 +1067,16 @@
     ]
   },
   {
+    "id": 1721,
+    "title": "Swapping Nodes in a Linked List",
+    "title_slug": "swapping-nodes-in-a-linked-list",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 1903,
     "title": "Largest Odd Number in String",
     "title_slug": "largest-odd-number-in-string",
