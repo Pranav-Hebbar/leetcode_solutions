@@ -1191,6 +1191,16 @@
     ]
   },
   {
+    "id": 3100,
+    "title": "Water Bottles II",
+    "title_slug": "water-bottles-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Math",
+      "Simulation"
+    ]
+  },
+  {
     "id": 3697,
     "title": "Compute Decimal Representation",
     "title_slug": "compute-decimal-representation",
