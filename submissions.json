@@ -1127,6 +1127,19 @@
     ]
   },
   {
+    "id": 1248,
+    "title": "Count Number of Nice Subarrays",
+    "title_slug": "count-number-of-nice-subarrays",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Math",
+      "Prefix Sum",
+      "Sliding Window"
+    ]
+  },
+  {
     "id": 1283,
     "title": "Find the Smallest Divisor Given a Threshold",
     "title_slug": "find-the-smallest-divisor-given-a-threshold",
