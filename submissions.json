@@ -567,6 +567,17 @@
     ]
   },
   {
+    "id": 219,
+    "title": "Contains Duplicate II",
+    "title_slug": "contains-duplicate-ii",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sliding Window"
+    ]
+  },
+  {
     "id": 229,
     "title": "Majority Element II",
     "title_slug": "majority-element-ii",
