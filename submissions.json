@@ -1329,6 +1329,17 @@
     ]
   },
   {
+    "id": 2396,
+    "title": "Strictly Palindromic Number",
+    "title_slug": "strictly-palindromic-number",
+    "difficulty": "Medium",
+    "skills": [
+      "Brainteaser",
+      "Math",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 2544,
     "title": "Alternating Digit Sum",
     "title_slug": "alternating-digit-sum",
