@@ -871,6 +871,18 @@
     ]
   },
   {
+    "id": 402,
+    "title": "Remove K Digits",
+    "title_slug": "remove-k-digits",
+    "difficulty": "Medium",
+    "skills": [
+      "Greedy",
+      "Monotonic Stack",
+      "Stack",
+      "String"
+    ]
+  },
+  {
     "id": 405,
     "title": "Convert a Number to Hexadecimal",
     "title_slug": "convert-a-number-to-hexadecimal",
