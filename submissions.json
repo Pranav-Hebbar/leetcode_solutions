@@ -1479,5 +1479,15 @@
       "Counting",
       "Hash Table"
     ]
+  },
+  {
+    "id": 3726,
+    "title": "Remove Zeros in Decimal Representation",
+    "title_slug": "remove-zeros-in-decimal-representation",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Simulation"
+    ]
   }
 ]
