@@ -1377,6 +1377,18 @@
     ]
   },
   {
+    "id": 2125,
+    "title": "Number of Laser Beams in a Bank",
+    "title_slug": "number-of-laser-beams-in-a-bank",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math",
+      "Matrix",
+      "String"
+    ]
+  },
+  {
     "id": 2149,
     "title": "Rearrange Array Elements by Sign",
     "title_slug": "rearrange-array-elements-by-sign",
