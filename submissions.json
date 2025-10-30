@@ -1451,6 +1451,16 @@
     ]
   },
   {
+    "id": 3370,
+    "title": "Smallest Number With All Set Bits",
+    "title_slug": "smallest-number-with-all-set-bits",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation",
+      "Math"
+    ]
+  },
+  {
     "id": 3697,
     "title": "Compute Decimal Representation",
     "title_slug": "compute-decimal-representation",
