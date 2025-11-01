@@ -1481,6 +1481,17 @@
     ]
   },
   {
+    "id": 3217,
+    "title": "Delete Nodes From Linked List Present in Array",
+    "title_slug": "delete-nodes-from-linked-list-present-in-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Linked List"
+    ]
+  },
+  {
     "id": 3289,
     "title": "The Two Sneaky Numbers of Digitville",
     "title_slug": "the-two-sneaky-numbers-of-digitville",
