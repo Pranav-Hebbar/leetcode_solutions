@@ -1276,6 +1276,18 @@
     ]
   },
   {
+    "id": 901,
+    "title": "Online Stock Span",
+    "title_slug": "online-stock-span",
+    "difficulty": "Medium",
+    "skills": [
+      "Data Stream",
+      "Design",
+      "Monotonic Stack",
+      "Stack"
+    ]
+  },
+  {
     "id": 930,
     "title": "Binary Subarrays With Sum",
     "title_slug": "binary-subarrays-with-sum",
