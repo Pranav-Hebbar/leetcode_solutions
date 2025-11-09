@@ -1612,6 +1612,16 @@
     ]
   },
   {
+    "id": 2169,
+    "title": "Count Operations to Obtain Zero",
+    "title_slug": "count-operations-to-obtain-zero",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2180,
     "title": "Count Integers With Even Digit Sum",
     "title_slug": "count-integers-with-even-digit-sum",
