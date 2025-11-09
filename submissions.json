@@ -498,6 +498,18 @@
     ]
   },
   {
+    "id": 143,
+    "title": "Reorder List",
+    "title_slug": "reorder-list",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Recursion",
+      "Stack",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 144,
     "title": "Binary Tree Preorder Traversal",
     "title_slug": "binary-tree-preorder-traversal",
