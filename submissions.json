@@ -1397,6 +1397,18 @@
     ]
   },
   {
+    "id": 981,
+    "title": "Time Based Key-Value Store",
+    "title_slug": "time-based-key-value-store",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Search",
+      "Design",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 992,
     "title": "Subarrays with K Different Integers",
     "title_slug": "subarrays-with-k-different-integers",
