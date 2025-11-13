@@ -1549,6 +1549,15 @@
     ]
   },
   {
+    "id": 1470,
+    "title": "Shuffle the Array",
+    "title_slug": "shuffle-the-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 1482,
     "title": "Minimum Number of Days to Make m Bouquets",
     "title_slug": "minimum-number-of-days-to-make-m-bouquets",
