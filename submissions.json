@@ -1215,6 +1215,15 @@
     ]
   },
   {
+    "id": 485,
+    "title": "Max Consecutive Ones",
+    "title_slug": "max-consecutive-ones",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 492,
     "title": "Construct the Rectangle",
     "title_slug": "construct-the-rectangle",
