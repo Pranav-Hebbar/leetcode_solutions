@@ -1631,6 +1631,16 @@
     ]
   },
   {
+    "id": 1929,
+    "title": "Concatenation of Array",
+    "title_slug": "concatenation-of-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 1945,
     "title": "Sum of Digits of String After Convert",
     "title_slug": "sum-of-digits-of-string-after-convert",
