@@ -1633,6 +1633,16 @@
     ]
   },
   {
+    "id": 1502,
+    "title": "Can Make Arithmetic Progression From Sequence",
+    "title_slug": "can-make-arithmetic-progression-from-sequence",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1518,
     "title": "Water Bottles",
     "title_slug": "water-bottles",
