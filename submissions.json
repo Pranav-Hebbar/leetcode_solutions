@@ -1961,5 +1961,17 @@
       "Math",
       "Simulation"
     ]
+  },
+  {
+    "id": 3745,
+    "title": "Maximize Expression of Three Elements",
+    "title_slug": "maximize-expression-of-three-elements",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Enumeration",
+      "Greedy",
+      "Sorting"
+    ]
   }
 ]
