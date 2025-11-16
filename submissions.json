@@ -1973,5 +1973,16 @@
       "Greedy",
       "Sorting"
     ]
+  },
+  {
+    "id": 3746,
+    "title": "Minimum String Length After Balanced Removals",
+    "title_slug": "minimum-string-length-after-balanced-removals",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting",
+      "Stack",
+      "String"
+    ]
   }
 ]
