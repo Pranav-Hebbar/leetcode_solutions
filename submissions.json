@@ -1630,6 +1630,15 @@
     ]
   },
   {
+    "id": 1437,
+    "title": "Check If All 1's Are at Least Length K Places Away",
+    "title_slug": "check-if-all-1s-are-at-least-length-k-places-away",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 1441,
     "title": "Build an Array With Stack Operations",
     "title_slug": "build-an-array-with-stack-operations",
