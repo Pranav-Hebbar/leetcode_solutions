@@ -1879,6 +1879,18 @@
     ]
   },
   {
+    "id": 2487,
+    "title": "Remove Nodes From Linked List",
+    "title_slug": "remove-nodes-from-linked-list",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Monotonic Stack",
+      "Recursion",
+      "Stack"
+    ]
+  },
+  {
     "id": 2544,
     "title": "Alternating Digit Sum",
     "title_slug": "alternating-digit-sum",
