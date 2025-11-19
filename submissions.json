@@ -1739,6 +1739,19 @@
     ]
   },
   {
+    "id": 1823,
+    "title": "Find the Winner of the Circular Game",
+    "title_slug": "find-the-winner-of-the-circular-game",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math",
+      "Queue",
+      "Recursion",
+      "Simulation"
+    ]
+  },
+  {
     "id": 1903,
     "title": "Largest Odd Number in String",
     "title_slug": "largest-odd-number-in-string",
