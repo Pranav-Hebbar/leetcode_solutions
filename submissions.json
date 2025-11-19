@@ -1826,6 +1826,18 @@
     ]
   },
   {
+    "id": 2154,
+    "title": "Keep Multiplying Found Values by Two",
+    "title_slug": "keep-multiplying-found-values-by-two",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Simulation",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2169,
     "title": "Count Operations to Obtain Zero",
     "title_slug": "count-operations-to-obtain-zero",
