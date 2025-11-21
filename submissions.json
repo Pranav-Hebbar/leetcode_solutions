@@ -1759,6 +1759,17 @@
     ]
   },
   {
+    "id": 1781,
+    "title": "Sum of Beauty of All Substrings",
+    "title_slug": "sum-of-beauty-of-all-substrings",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 1823,
     "title": "Find the Winner of the Circular Game",
     "title_slug": "find-the-winner-of-the-circular-game",
