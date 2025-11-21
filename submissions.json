@@ -980,6 +980,16 @@
     ]
   },
   {
+    "id": 319,
+    "title": "Bulb Switcher",
+    "title_slug": "bulb-switcher",
+    "difficulty": "Medium",
+    "skills": [
+      "Brainteaser",
+      "Math"
+    ]
+  },
+  {
     "id": 326,
     "title": "Power of Three",
     "title_slug": "power-of-three",
