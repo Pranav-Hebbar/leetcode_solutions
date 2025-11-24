@@ -1616,6 +1616,16 @@
     ]
   },
   {
+    "id": 1018,
+    "title": "Binary Prefix Divisible By 5",
+    "title_slug": "binary-prefix-divisible-by-5",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 1037,
     "title": "Valid Boomerang",
     "title_slug": "valid-boomerang",
