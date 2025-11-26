@@ -1462,6 +1462,18 @@
     ]
   },
   {
+    "id": 622,
+    "title": "Design Circular Queue",
+    "title_slug": "design-circular-queue",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Design",
+      "Linked List",
+      "Queue"
+    ]
+  },
+  {
     "id": 633,
     "title": "Sum of Square Numbers",
     "title_slug": "sum-of-square-numbers",
