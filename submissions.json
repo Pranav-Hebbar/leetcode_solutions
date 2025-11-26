@@ -1786,6 +1786,16 @@
     ]
   },
   {
+    "id": 1513,
+    "title": "Number of Substrings With Only 1s",
+    "title_slug": "number-of-substrings-with-only-1s",
+    "difficulty": "Medium",
+    "skills": [
+      "Math",
+      "String"
+    ]
+  },
+  {
     "id": 1518,
     "title": "Water Bottles",
     "title_slug": "water-bottles",
