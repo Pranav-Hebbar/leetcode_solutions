@@ -1004,6 +1004,17 @@
     ]
   },
   {
+    "id": 299,
+    "title": "Bulls and Cows",
+    "title_slug": "bulls-and-cows",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 319,
     "title": "Bulb Switcher",
     "title_slug": "bulb-switcher",
