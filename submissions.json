@@ -364,6 +364,16 @@
     ]
   },
   {
+    "id": 71,
+    "title": "Simplify Path",
+    "title_slug": "simplify-path",
+    "difficulty": "Medium",
+    "skills": [
+      "Stack",
+      "String"
+    ]
+  },
+  {
     "id": 74,
     "title": "Search a 2D Matrix",
     "title_slug": "search-a-2d-matrix",
