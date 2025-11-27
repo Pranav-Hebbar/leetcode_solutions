@@ -1472,6 +1472,16 @@
     ]
   },
   {
+    "id": 593,
+    "title": "Valid Square",
+    "title_slug": "valid-square",
+    "difficulty": "Medium",
+    "skills": [
+      "Geometry",
+      "Math"
+    ]
+  },
+  {
     "id": 622,
     "title": "Design Circular Queue",
     "title_slug": "design-circular-queue",
