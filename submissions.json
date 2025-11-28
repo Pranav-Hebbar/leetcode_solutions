@@ -842,6 +842,16 @@
     ]
   },
   {
+    "id": 223,
+    "title": "Rectangle Area",
+    "title_slug": "rectangle-area",
+    "difficulty": "Medium",
+    "skills": [
+      "Geometry",
+      "Math"
+    ]
+  },
+  {
     "id": 225,
     "title": "Implement Stack using Queues",
     "title_slug": "implement-stack-using-queues",
