@@ -1420,6 +1420,18 @@
     ]
   },
   {
+    "id": 539,
+    "title": "Minimum Time Difference",
+    "title_slug": "minimum-time-difference",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 540,
     "title": "Single Element in a Sorted Array",
     "title_slug": "single-element-in-a-sorted-array",
