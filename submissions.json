@@ -2163,6 +2163,16 @@
     ]
   },
   {
+    "id": 3512,
+    "title": "Minimum Operations to Make Array Sum Divisible by K",
+    "title_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 3697,
     "title": "Compute Decimal Representation",
     "title_slug": "compute-decimal-representation",
