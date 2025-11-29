@@ -2058,6 +2058,15 @@
     ]
   },
   {
+    "id": 2235,
+    "title": "Add Two Integers",
+    "title_slug": "add-two-integers",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 2396,
     "title": "Strictly Palindromic Number",
     "title_slug": "strictly-palindromic-number",
