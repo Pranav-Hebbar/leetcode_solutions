@@ -215,3 +215,4 @@
 | 3745 | [Maximize Expression of Three Elements](https://leetcode.com/problems/maximize-expression-of-three-elements) | Easy | `Array` `Enumeration` `Greedy` `Sorting` |
 | 3746 | [Minimum String Length After Balanced Removals](https://leetcode.com/problems/minimum-string-length-after-balanced-removals) | Medium | `Counting` `Stack` `String` |
 | 3759 | [Count Elements With at Least K Greater Values](https://leetcode.com/problems/count-elements-with-at-least-k-greater-values) | Medium | `Array` `Binary Search` `Divide and Conquer` `Quickselect` `Sorting` |
+| 3760 | [Maximum Substrings With Distinct Start](https://leetcode.com/problems/maximum-substrings-with-distinct-start) | Medium | `Hash Table` `String` |
