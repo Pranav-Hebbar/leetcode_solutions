@@ -2194,6 +2194,18 @@
     ]
   },
   {
+    "id": 3623,
+    "title": "Count Number of Trapezoids I",
+    "title_slug": "count-number-of-trapezoids-i",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Geometry",
+      "Hash Table",
+      "Math"
+    ]
+  },
+  {
     "id": 3697,
     "title": "Compute Decimal Representation",
     "title_slug": "compute-decimal-representation",
