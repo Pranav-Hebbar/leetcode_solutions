@@ -623,6 +623,20 @@
     ]
   },
   {
+    "id": 149,
+    "title": "Max Points on a Line",
+    "title_slug": "max-points-on-a-line",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Euclidean Algorithm",
+      "Geometry",
+      "Greatest Common Divisor",
+      "Hash Table",
+      "Math"
+    ]
+  },
+  {
     "id": 150,
     "title": "Evaluate Reverse Polish Notation",
     "title_slug": "evaluate-reverse-polish-notation",
