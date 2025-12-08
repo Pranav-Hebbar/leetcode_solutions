@@ -1983,6 +1983,16 @@
     ]
   },
   {
+    "id": 1925,
+    "title": "Count Square Sum Triples",
+    "title_slug": "count-square-sum-triples",
+    "difficulty": "Easy",
+    "skills": [
+      "Enumeration",
+      "Math"
+    ]
+  },
+  {
     "id": 1929,
     "title": "Concatenation of Array",
     "title_slug": "concatenation-of-array",
