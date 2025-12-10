@@ -2261,6 +2261,17 @@
     ]
   },
   {
+    "id": 3583,
+    "title": "Count Special Triplets",
+    "title_slug": "count-special-triplets",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 3623,
     "title": "Count Number of Trapezoids I",
     "title_slug": "count-number-of-trapezoids-i",
