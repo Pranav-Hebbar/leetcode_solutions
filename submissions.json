@@ -2238,6 +2238,18 @@
     ]
   },
   {
+    "id": 3577,
+    "title": "Count the Number of Computer Unlocking Permutations",
+    "title_slug": "count-the-number-of-computer-unlocking-permutations",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Brainteaser",
+      "Combinatorics",
+      "Math"
+    ]
+  },
+  {
     "id": 3623,
     "title": "Count Number of Trapezoids I",
     "title_slug": "count-number-of-trapezoids-i",
