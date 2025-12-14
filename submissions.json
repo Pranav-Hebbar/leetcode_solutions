@@ -2438,5 +2438,15 @@
       "Hash Table",
       "String"
     ]
+  },
+  {
+    "id": 3774,
+    "title": "Absolute Difference Between Maximum and Minimum K Elements",
+    "title_slug": "absolute-difference-between-maximum-and-minimum-k-elements",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting"
+    ]
   }
 ]
