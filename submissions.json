@@ -2182,6 +2182,16 @@
     ]
   },
   {
+    "id": 2348,
+    "title": "Number of Zero-Filled Subarrays",
+    "title_slug": "number-of-zero-filled-subarrays",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 2396,
     "title": "Strictly Palindromic Number",
     "title_slug": "strictly-palindromic-number",
