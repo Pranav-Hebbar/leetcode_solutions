@@ -2203,6 +2203,15 @@
     ]
   },
   {
+    "id": 2414,
+    "title": "Length of the Longest Alphabetical Continuous Substring",
+    "title_slug": "length-of-the-longest-alphabetical-continuous-substring",
+    "difficulty": "Medium",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2485,
     "title": "Find the Pivot Integer",
     "title_slug": "find-the-pivot-integer",
