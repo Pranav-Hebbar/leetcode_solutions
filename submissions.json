@@ -2502,5 +2502,17 @@
       "String",
       "Two Pointers"
     ]
+  },
+  {
+    "id": 3784,
+    "title": "Minimum Deletion Cost to Make All Characters Equal",
+    "title_slug": "minimum-deletion-cost-to-make-all-characters-equal",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Enumeration",
+      "Hash Table",
+      "String"
+    ]
   }
 ]
