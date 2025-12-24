@@ -2265,6 +2265,17 @@
     ]
   },
   {
+    "id": 3074,
+    "title": "Apple Redistribution into Boxes",
+    "title_slug": "apple-redistribution-into-boxes",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 3100,
     "title": "Water Bottles II",
     "title_slug": "water-bottles-ii",
