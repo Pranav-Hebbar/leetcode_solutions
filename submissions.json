@@ -2276,6 +2276,17 @@
     ]
   },
   {
+    "id": 3075,
+    "title": "Maximize Happiness of Selected Children",
+    "title_slug": "maximize-happiness-of-selected-children",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 3100,
     "title": "Water Bottles II",
     "title_slug": "water-bottles-ii",
