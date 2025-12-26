@@ -2223,6 +2223,16 @@
     ]
   },
   {
+    "id": 2483,
+    "title": "Minimum Penalty for a Shop",
+    "title_slug": "minimum-penalty-for-a-shop",
+    "difficulty": "Medium",
+    "skills": [
+      "Prefix Sum",
+      "String"
+    ]
+  },
+  {
     "id": 2485,
     "title": "Find the Pivot Integer",
     "title_slug": "find-the-pivot-integer",
