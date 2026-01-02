@@ -1763,6 +1763,17 @@
     ]
   },
   {
+    "id": 961,
+    "title": "N-Repeated Element in Size 2N Array",
+    "title_slug": "n-repeated-element-in-size-2n-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Pigeonhole Principle"
+    ]
+  },
+  {
     "id": 981,
     "title": "Time Based Key-Value Store",
     "title_slug": "time-based-key-value-store",
