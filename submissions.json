@@ -1908,6 +1908,18 @@
     ]
   },
   {
+    "id": 1390,
+    "title": "Four Divisors",
+    "title_slug": "four-divisors",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math",
+      "Prime Factorization",
+      "Sieve Theory"
+    ]
+  },
+  {
     "id": 1423,
     "title": "Maximum Points You Can Obtain from Cards",
     "title_slug": "maximum-points-you-can-obtain-from-cards",
