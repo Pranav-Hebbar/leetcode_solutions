@@ -2125,6 +2125,17 @@
     ]
   },
   {
+    "id": 1975,
+    "title": "Maximum Matrix Sum",
+    "title_slug": "maximum-matrix-sum",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Matrix"
+    ]
+  },
+  {
     "id": 2043,
     "title": "Simple Bank System",
     "title_slug": "simple-bank-system",
