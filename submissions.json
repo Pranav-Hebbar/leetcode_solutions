@@ -1865,6 +1865,17 @@
     ]
   },
   {
+    "id": 1266,
+    "title": "Minimum Time Visiting All Points",
+    "title_slug": "minimum-time-visiting-all-points",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Geometry",
+      "Math"
+    ]
+  },
+  {
     "id": 1283,
     "title": "Find the Smallest Divisor Given a Threshold",
     "title_slug": "find-the-smallest-divisor-given-a-threshold",
