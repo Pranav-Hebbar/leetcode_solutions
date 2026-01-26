@@ -1852,6 +1852,16 @@
     ]
   },
   {
+    "id": 1200,
+    "title": "Minimum Absolute Difference",
+    "title_slug": "minimum-absolute-difference",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1248,
     "title": "Count Number of Nice Subarrays",
     "title_slug": "count-number-of-nice-subarrays",
