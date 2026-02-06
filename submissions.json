@@ -2562,6 +2562,18 @@
     ]
   },
   {
+    "id": 3634,
+    "title": "Minimum Removals to Balance Array",
+    "title_slug": "minimum-removals-to-balance-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Sliding Window",
+      "Sorting"
+    ]
+  },
+  {
     "id": 3697,
     "title": "Compute Decimal Representation",
     "title_slug": "compute-decimal-representation",
