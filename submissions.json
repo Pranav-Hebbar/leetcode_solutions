@@ -2724,5 +2724,16 @@
       "Array",
       "Enumeration"
     ]
+  },
+  {
+    "id": 3834,
+    "title": "Merge Adjacent Equal Elements",
+    "title_slug": "merge-adjacent-equal-elements",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Simulation",
+      "Stack"
+    ]
   }
 ]
