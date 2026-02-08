@@ -2714,5 +2714,15 @@
       "Hash Table",
       "String"
     ]
+  },
+  {
+    "id": 3833,
+    "title": "Count Dominant Indices",
+    "title_slug": "count-dominant-indices",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Enumeration"
+    ]
   }
 ]
