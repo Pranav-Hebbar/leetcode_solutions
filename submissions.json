@@ -2627,6 +2627,19 @@
     ]
   },
   {
+    "id": 3719,
+    "title": "Longest Balanced Subarray I",
+    "title_slug": "longest-balanced-subarray-i",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Hash Table",
+      "Prefix Sum",
+      "Segment Tree"
+    ]
+  },
+  {
     "id": 3726,
     "title": "Remove Zeros in Decimal Representation",
     "title_slug": "remove-zeros-in-decimal-representation",
