@@ -534,6 +534,19 @@
     ]
   },
   {
+    "id": 96,
+    "title": "Unique Binary Search Trees",
+    "title_slug": "unique-binary-search-trees",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Search Tree",
+      "Binary Tree",
+      "Dynamic Programming",
+      "Math",
+      "Tree"
+    ]
+  },
+  {
     "id": 98,
     "title": "Validate Binary Search Tree",
     "title_slug": "validate-binary-search-tree",
