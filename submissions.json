@@ -2978,5 +2978,17 @@
       "Simulation",
       "Stack"
     ]
+  },
+  {
+    "id": 3842,
+    "title": "Toggle Light Bulbs",
+    "title_slug": "toggle-light-bulbs",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Simulation",
+      "Sorting"
+    ]
   }
 ]
