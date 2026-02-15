@@ -2990,5 +2990,16 @@
       "Simulation",
       "Sorting"
     ]
+  },
+  {
+    "id": 3843,
+    "title": "First Element with Unique Frequency",
+    "title_slug": "first-element-with-unique-frequency",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table"
+    ]
   }
 ]
