@@ -1871,6 +1871,15 @@
     ]
   },
   {
+    "id": 693,
+    "title": "Binary Number with Alternating Bits",
+    "title_slug": "binary-number-with-alternating-bits",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 700,
     "title": "Search in a Binary Search Tree",
     "title_slug": "search-in-a-binary-search-tree",
