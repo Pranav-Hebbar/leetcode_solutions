@@ -693,6 +693,19 @@
     ]
   },
   {
+    "id": 105,
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "title_slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Tree",
+      "Divide and Conquer",
+      "Hash Table",
+      "Tree"
+    ]
+  },
+  {
     "id": 107,
     "title": "Binary Tree Level Order Traversal II",
     "title_slug": "binary-tree-level-order-traversal-ii",
