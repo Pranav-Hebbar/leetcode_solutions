@@ -198,6 +198,7 @@
 | 0744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | Easy | `Array` `Binary Search` |
 | 0762 | [Prime Number of Set Bits in Binary Representation](https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation) | Easy | `Bit Manipulation` `Math` `Primality Test` |
 | 0853 | [Car Fleet](https://leetcode.com/problems/car-fleet) | Medium | `Array` `Monotonic Stack` `Sorting` `Stack` |
+| 0868 | [Binary Gap](https://leetcode.com/problems/binary-gap) | Easy | `Bit Manipulation` |
 | 0875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas) | Medium | `Array` `Binary Search` |
 | 0876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | Easy | `Linked List` `Two Pointers` |
 | 0901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | Medium | `Data Stream` `Design` `Monotonic Stack` `Stack` |

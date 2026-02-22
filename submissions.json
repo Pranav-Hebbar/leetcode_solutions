@@ -2127,6 +2127,15 @@
     ]
   },
   {
+    "id": 868,
+    "title": "Binary Gap",
+    "title_slug": "binary-gap",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 875,
     "title": "Koko Eating Bananas",
     "title_slug": "koko-eating-bananas",
