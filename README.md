@@ -298,3 +298,4 @@
 | 3834 | [Merge Adjacent Equal Elements](https://leetcode.com/problems/merge-adjacent-equal-elements) | Medium | `Array` `Simulation` `Stack` |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs) | Easy | `Array` `Hash Table` `Simulation` `Sorting` |
 | 3843 | [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency) | Medium | `Array` `Counting` `Hash Table` |
+| 3847 | [Find the Score Difference in a Game](https://leetcode.com/problems/find-the-score-difference-in-a-game) | Medium | `Array` `Simulation` |
