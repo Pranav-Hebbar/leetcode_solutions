@@ -3226,5 +3226,15 @@
       "Array",
       "Simulation"
     ]
+  },
+  {
+    "id": 3848,
+    "title": "Check Digitorial Permutation",
+    "title_slug": "check-digitorial-permutation",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting",
+      "Math"
+    ]
   }
 ]
