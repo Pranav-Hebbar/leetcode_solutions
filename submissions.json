@@ -3278,5 +3278,16 @@
       "Counting",
       "Math"
     ]
+  },
+  {
+    "id": 3849,
+    "title": "Maximum Bitwise XOR After Rearrangement",
+    "title_slug": "maximum-bitwise-xor-after-rearrangement",
+    "difficulty": "Medium",
+    "skills": [
+      "Bit Manipulation",
+      "Greedy",
+      "String"
+    ]
   }
 ]
