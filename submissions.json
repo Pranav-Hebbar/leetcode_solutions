@@ -1382,6 +1382,16 @@
     ]
   },
   {
+    "id": 275,
+    "title": "H-Index II",
+    "title_slug": "h-index-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  {
     "id": 278,
     "title": "First Bad Version",
     "title_slug": "first-bad-version",
