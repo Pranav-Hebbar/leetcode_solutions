@@ -2199,6 +2199,18 @@
     ]
   },
   {
+    "id": 907,
+    "title": "Sum of Subarray Minimums",
+    "title_slug": "sum-of-subarray-minimums",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Monotonic Stack",
+      "Stack"
+    ]
+  },
+  {
     "id": 930,
     "title": "Binary Subarrays With Sum",
     "title_slug": "binary-subarrays-with-sum",
