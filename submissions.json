@@ -1646,6 +1646,16 @@
     ]
   },
   {
+    "id": 401,
+    "title": "Binary Watch",
+    "title_slug": "binary-watch",
+    "difficulty": "Easy",
+    "skills": [
+      "Backtracking",
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 402,
     "title": "Remove K Digits",
     "title_slug": "remove-k-digits",
