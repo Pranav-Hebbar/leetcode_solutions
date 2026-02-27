@@ -2620,6 +2620,17 @@
     ]
   },
   {
+    "id": 1653,
+    "title": "Minimum Deletions to Make String Balanced",
+    "title_slug": "minimum-deletions-to-make-string-balanced",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Stack",
+      "String"
+    ]
+  },
+  {
     "id": 1716,
     "title": "Calculate Money in Leetcode Bank",
     "title_slug": "calculate-money-in-leetcode-bank",
