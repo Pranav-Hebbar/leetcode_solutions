@@ -2644,6 +2644,16 @@
     ]
   },
   {
+    "id": 1689,
+    "title": "Partitioning Into Minimum Number Of Deci-Binary Numbers",
+    "title_slug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+    "difficulty": "Medium",
+    "skills": [
+      "Greedy",
+      "String"
+    ]
+  },
+  {
     "id": 1716,
     "title": "Calculate Money in Leetcode Bank",
     "title_slug": "calculate-money-in-leetcode-bank",
