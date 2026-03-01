@@ -3407,5 +3407,14 @@
       "Greedy",
       "String"
     ]
+  },
+  {
+    "id": 3856,
+    "title": "Trim Trailing Vowels",
+    "title_slug": "trim-trailing-vowels",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
   }
 ]
