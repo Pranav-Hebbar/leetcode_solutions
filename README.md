@@ -316,3 +316,4 @@
 | 3848 | [Check Digitorial Permutation](https://leetcode.com/problems/check-digitorial-permutation) | Medium | `Counting` `Math` |
 | 3849 | [Maximum Bitwise XOR After Rearrangement](https://leetcode.com/problems/maximum-bitwise-xor-after-rearrangement) | Medium | `Bit Manipulation` `Greedy` `String` |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels) | Easy | `String` |
+| 3857 | [Minimum Cost to Split into Ones](https://leetcode.com/problems/minimum-cost-to-split-into-ones) | Medium | `Dynamic Programming` `Math` |
