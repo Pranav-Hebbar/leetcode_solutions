@@ -970,6 +970,18 @@
     ]
   },
   {
+    "id": 146,
+    "title": "LRU Cache",
+    "title_slug": "lru-cache",
+    "difficulty": "Medium",
+    "skills": [
+      "Design",
+      "Doubly-Linked List",
+      "Hash Table",
+      "Linked List"
+    ]
+  },
+  {
     "id": 149,
     "title": "Max Points on a Line",
     "title_slug": "max-points-on-a-line",
