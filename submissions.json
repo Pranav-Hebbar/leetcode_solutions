@@ -516,6 +516,15 @@
     ]
   },
   {
+    "id": 77,
+    "title": "Combinations",
+    "title_slug": "combinations",
+    "difficulty": "Medium",
+    "skills": [
+      "Backtracking"
+    ]
+  },
+  {
     "id": 78,
     "title": "Subsets",
     "title_slug": "subsets",
