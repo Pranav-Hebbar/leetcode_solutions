@@ -1002,6 +1002,19 @@
     ]
   },
   {
+    "id": 148,
+    "title": "Sort List",
+    "title_slug": "sort-list",
+    "difficulty": "Medium",
+    "skills": [
+      "Divide and Conquer",
+      "Linked List",
+      "Merge Sort",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 149,
     "title": "Max Points on a Line",
     "title_slug": "max-points-on-a-line",
