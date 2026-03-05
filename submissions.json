@@ -2768,6 +2768,15 @@
     ]
   },
   {
+    "id": 1758,
+    "title": "Minimum Changes To Make Alternating Binary String",
+    "title_slug": "minimum-changes-to-make-alternating-binary-string",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 1781,
     "title": "Sum of Beauty of All Substrings",
     "title_slug": "sum-of-beauty-of-all-substrings",
