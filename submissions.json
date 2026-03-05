@@ -1903,6 +1903,22 @@
     ]
   },
   {
+    "id": 493,
+    "title": "Reverse Pairs",
+    "title_slug": "reverse-pairs",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Binary Indexed Tree",
+      "Binary Search",
+      "Divide and Conquer",
+      "Merge Sort",
+      "Ordered Set",
+      "Segment Tree",
+      "Treap"
+    ]
+  },
+  {
     "id": 495,
     "title": "Teemo Attacking",
     "title_slug": "teemo-attacking",
