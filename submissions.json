@@ -2804,6 +2804,15 @@
     ]
   },
   {
+    "id": 1784,
+    "title": "Check if Binary String Has at Most One Segment of Ones",
+    "title_slug": "check-if-binary-string-has-at-most-one-segment-of-ones",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 1823,
     "title": "Find the Winner of the Circular Game",
     "title_slug": "find-the-winner-of-the-circular-game",
