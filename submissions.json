@@ -1885,6 +1885,18 @@
     ]
   },
   {
+    "id": 460,
+    "title": "LFU Cache",
+    "title_slug": "lfu-cache",
+    "difficulty": "Hard",
+    "skills": [
+      "Design",
+      "Doubly-Linked List",
+      "Hash Table",
+      "Linked List"
+    ]
+  },
+  {
     "id": 485,
     "title": "Max Consecutive Ones",
     "title_slug": "max-consecutive-ones",
