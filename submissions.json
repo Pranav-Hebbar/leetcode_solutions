@@ -3588,5 +3588,14 @@
       "Dynamic Programming",
       "Math"
     ]
+  },
+  {
+    "id": 3861,
+    "title": "Minimum Capacity Box",
+    "title_slug": "minimum-capacity-box",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
   }
 ]

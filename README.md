@@ -331,3 +331,4 @@
 | 3852 | [Smallest Pair With Different Frequencies](https://leetcode.com/problems/smallest-pair-with-different-frequencies) | Easy | `Array` `Counting` `Hash Table` |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels) | Easy | `String` |
 | 3857 | [Minimum Cost to Split into Ones](https://leetcode.com/problems/minimum-cost-to-split-into-ones) | Medium | `Dynamic Programming` `Math` |
+| 3861 | [Minimum Capacity Box](https://leetcode.com/problems/minimum-capacity-box) | Easy | `Array` |
