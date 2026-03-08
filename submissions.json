@@ -3597,5 +3597,15 @@
     "skills": [
       "Array"
     ]
+  },
+  {
+    "id": 3862,
+    "title": "Find the Smallest Balanced Index",
+    "title_slug": "find-the-smallest-balanced-index",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
   }
 ]
