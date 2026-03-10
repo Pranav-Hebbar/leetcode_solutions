@@ -1559,6 +1559,20 @@
     ]
   },
   {
+    "id": 297,
+    "title": "Serialize and Deserialize Binary Tree",
+    "title_slug": "serialize-and-deserialize-binary-tree",
+    "difficulty": "Hard",
+    "skills": [
+      "Binary Tree",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Design",
+      "String",
+      "Tree"
+    ]
+  },
+  {
     "id": 299,
     "title": "Bulls and Cows",
     "title_slug": "bulls-and-cows",
