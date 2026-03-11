@@ -2496,6 +2496,15 @@
     ]
   },
   {
+    "id": 1009,
+    "title": "Complement of Base 10 Integer",
+    "title_slug": "complement-of-base-10-integer",
+    "difficulty": "Easy",
+    "skills": [
+      "Bit Manipulation"
+    ]
+  },
+  {
     "id": 1011,
     "title": "Capacity To Ship Packages Within D Days",
     "title_slug": "capacity-to-ship-packages-within-d-days",
