@@ -3040,6 +3040,20 @@
     ]
   },
   {
+    "id": 1985,
+    "title": "Find the Kth Largest Integer in the Array",
+    "title_slug": "find-the-kth-largest-integer-in-the-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Heap (Priority Queue)",
+      "Quickselect",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 2043,
     "title": "Simple Bank System",
     "title_slug": "simple-bank-system",
