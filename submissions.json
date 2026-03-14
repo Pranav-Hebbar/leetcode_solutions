@@ -2257,6 +2257,20 @@
     ]
   },
   {
+    "id": 703,
+    "title": "Kth Largest Element in a Stream",
+    "title_slug": "kth-largest-element-in-a-stream",
+    "difficulty": "Easy",
+    "skills": [
+      "Binary Search Tree",
+      "Binary Tree",
+      "Data Stream",
+      "Design",
+      "Heap (Priority Queue)",
+      "Tree"
+    ]
+  },
+  {
     "id": 704,
     "title": "Binary Search",
     "title_slug": "binary-search",
