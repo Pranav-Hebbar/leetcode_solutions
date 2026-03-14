@@ -1620,6 +1620,19 @@
     ]
   },
   {
+    "id": 324,
+    "title": "Wiggle Sort II",
+    "title_slug": "wiggle-sort-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Greedy",
+      "Quickselect",
+      "Sorting"
+    ]
+  },
+  {
     "id": 326,
     "title": "Power of Three",
     "title_slug": "power-of-three",
