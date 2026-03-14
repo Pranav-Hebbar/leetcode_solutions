@@ -2668,6 +2668,16 @@
     ]
   },
   {
+    "id": 1415,
+    "title": "The k-th Lexicographical String of All Happy Strings of Length n",
+    "title_slug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
+    "difficulty": "Medium",
+    "skills": [
+      "Backtracking",
+      "String"
+    ]
+  },
+  {
     "id": 1423,
     "title": "Maximum Points You Can Obtain from Cards",
     "title_slug": "maximum-points-you-can-obtain-from-cards",
