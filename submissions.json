@@ -2495,6 +2495,22 @@
     ]
   },
   {
+    "id": 973,
+    "title": "K Closest Points to Origin",
+    "title_slug": "k-closest-points-to-origin",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Geometry",
+      "Heap (Priority Queue)",
+      "K-D Tree",
+      "Math",
+      "Quickselect",
+      "Sorting"
+    ]
+  },
+  {
     "id": 981,
     "title": "Time Based Key-Value Store",
     "title_slug": "time-based-key-value-store",
