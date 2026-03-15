@@ -1332,6 +1332,18 @@
     ]
   },
   {
+    "id": 222,
+    "title": "Count Complete Tree Nodes",
+    "title_slug": "count-complete-tree-nodes",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Search",
+      "Binary Tree",
+      "Bit Manipulation",
+      "Tree"
+    ]
+  },
+  {
     "id": 223,
     "title": "Rectangle Area",
     "title_slug": "rectangle-area",
