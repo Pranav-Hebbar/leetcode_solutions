@@ -3775,5 +3775,16 @@
       "Array",
       "Prefix Sum"
     ]
+  },
+  {
+    "id": 3866,
+    "title": "First Unique Even Element",
+    "title_slug": "first-unique-even-element",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting",
+      "Hash Table"
+    ]
   }
 ]

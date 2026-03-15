@@ -347,3 +347,4 @@
 | 3857 | [Minimum Cost to Split into Ones](https://leetcode.com/problems/minimum-cost-to-split-into-ones) | Medium | `Dynamic Programming` `Math` |
 | 3861 | [Minimum Capacity Box](https://leetcode.com/problems/minimum-capacity-box) | Easy | `Array` |
 | 3862 | [Find the Smallest Balanced Index](https://leetcode.com/problems/find-the-smallest-balanced-index) | Medium | `Array` `Prefix Sum` |
+| 3866 | [First Unique Even Element](https://leetcode.com/problems/first-unique-even-element) | Easy | `Array` `Counting` `Hash Table` |
