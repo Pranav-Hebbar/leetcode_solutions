@@ -1795,6 +1795,17 @@
     ]
   },
   {
+    "id": 392,
+    "title": "Is Subsequence",
+    "title_slug": "is-subsequence",
+    "difficulty": "Easy",
+    "skills": [
+      "Dynamic Programming",
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 401,
     "title": "Binary Watch",
     "title_slug": "binary-watch",
