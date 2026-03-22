@@ -3037,6 +3037,16 @@
     ]
   },
   {
+    "id": 1886,
+    "title": "Determine Whether Matrix Can Be Obtained By Rotation",
+    "title_slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Matrix"
+    ]
+  },
+  {
     "id": 1901,
     "title": "Find a Peak Element II",
     "title_slug": "find-a-peak-element-ii",
