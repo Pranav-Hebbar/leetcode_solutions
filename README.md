@@ -91,6 +91,7 @@
 | 0129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | Medium | `Binary Tree` `Depth-First Search` `Tree` |
 | 0131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning) | Medium | `Backtracking` `Dynamic Programming` `String` |
 | 0134 | [Gas Station](https://leetcode.com/problems/gas-station) | Medium | `Array` `Greedy` |
+| 0135 | [Candy](https://leetcode.com/problems/candy) | Hard | `Array` `Greedy` |
 | 0136 | [Single Number](https://leetcode.com/problems/single-number) | Easy | `Array` `Bit Manipulation` |
 | 0138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer) | Medium | `Hash Table` `Linked List` |
 | 0141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | Easy | `Floyd's Cycle Finding Algorithm` `Hash Table` `Linked List` `Two Pointers` |
