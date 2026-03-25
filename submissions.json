@@ -3559,6 +3559,18 @@
     ]
   },
   {
+    "id": 3546,
+    "title": "Equal Sum Grid Partition I",
+    "title_slug": "equal-sum-grid-partition-i",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Enumeration",
+      "Matrix",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 3577,
     "title": "Count the Number of Computer Unlocking Permutations",
     "title_slug": "count-the-number-of-computer-unlocking-permutations",
