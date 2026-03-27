@@ -3417,6 +3417,18 @@
     ]
   },
   {
+    "id": 2946,
+    "title": "Matrix Similarity After Cyclic Shifts",
+    "title_slug": "matrix-similarity-after-cyclic-shifts",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math",
+      "Matrix",
+      "Simulation"
+    ]
+  },
+  {
     "id": 3005,
     "title": "Count Elements With Maximum Frequency",
     "title_slug": "count-elements-with-maximum-frequency",
