@@ -1583,6 +1583,19 @@
     ]
   },
   {
+    "id": 257,
+    "title": "Binary Tree Paths",
+    "title_slug": "binary-tree-paths",
+    "difficulty": "Easy",
+    "skills": [
+      "Backtracking",
+      "Binary Tree",
+      "Depth-First Search",
+      "String",
+      "Tree"
+    ]
+  },
+  {
     "id": 258,
     "title": "Add Digits",
     "title_slug": "add-digits",
