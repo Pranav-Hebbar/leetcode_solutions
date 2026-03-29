@@ -3982,5 +3982,15 @@
       "Counting",
       "Hash Table"
     ]
+  },
+  {
+    "id": 3880,
+    "title": "Minimum Absolute Difference Between Two Values",
+    "title_slug": "minimum-absolute-difference-between-two-values",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Enumeration"
+    ]
   }
 ]
