@@ -3117,6 +3117,19 @@
     ]
   },
   {
+    "id": 1851,
+    "title": "Minimum Interval to Include Each Query",
+    "title_slug": "minimum-interval-to-include-each-query",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Heap (Priority Queue)",
+      "Sorting",
+      "Sweep Line"
+    ]
+  },
+  {
     "id": 1877,
     "title": "Minimize Maximum Pair Sum in Array",
     "title_slug": "minimize-maximum-pair-sum-in-array",
