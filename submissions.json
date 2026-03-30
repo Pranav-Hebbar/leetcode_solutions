@@ -3437,6 +3437,17 @@
     ]
   },
   {
+    "id": 2840,
+    "title": "Check if Strings Can be Made Equal With Operations II",
+    "title_slug": "check-if-strings-can-be-made-equal-with-operations-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 2906,
     "title": "Construct Product Matrix",
     "title_slug": "construct-product-matrix",
