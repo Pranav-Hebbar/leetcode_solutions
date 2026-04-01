@@ -3484,6 +3484,18 @@
     ]
   },
   {
+    "id": 2751,
+    "title": "Robot Collisions",
+    "title_slug": "robot-collisions",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Simulation",
+      "Sorting",
+      "Stack"
+    ]
+  },
+  {
     "id": 2769,
     "title": "Find the Maximum Achievable Number",
     "title_slug": "find-the-maximum-achievable-number",
