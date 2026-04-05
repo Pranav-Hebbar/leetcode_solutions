@@ -2397,6 +2397,16 @@
     ]
   },
   {
+    "id": 657,
+    "title": "Robot Return to Origin",
+    "title_slug": "robot-return-to-origin",
+    "difficulty": "Easy",
+    "skills": [
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 692,
     "title": "Top K Frequent Words",
     "title_slug": "top-k-frequent-words",
