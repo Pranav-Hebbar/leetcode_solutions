@@ -3814,6 +3814,18 @@
     ]
   },
   {
+    "id": 3653,
+    "title": "XOR After Range Multiplication Queries I",
+    "title_slug": "xor-after-range-multiplication-queries-i",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Prefix Sum",
+      "Simulation"
+    ]
+  },
+  {
     "id": 3697,
     "title": "Compute Decimal Representation",
     "title_slug": "compute-decimal-representation",
