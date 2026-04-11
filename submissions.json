@@ -3922,6 +3922,16 @@
     ]
   },
   {
+    "id": 3741,
+    "title": "Minimum Distance Between Three Equal Elements II",
+    "title_slug": "minimum-distance-between-three-equal-elements-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 3745,
     "title": "Maximize Expression of Three Elements",
     "title_slug": "maximize-expression-of-three-elements",
