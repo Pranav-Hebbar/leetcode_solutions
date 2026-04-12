@@ -384,3 +384,4 @@
 | 3866 | [First Unique Even Element](https://leetcode.com/problems/first-unique-even-element) | Easy | `Array` `Counting` `Hash Table` |
 | 3880 | [Minimum Absolute Difference Between Two Values](https://leetcode.com/problems/minimum-absolute-difference-between-two-values) | Easy | `Array` `Enumeration` |
 | 3889 | [Mirror Frequency Distance](https://leetcode.com/problems/mirror-frequency-distance) | Medium | `Counting` `Hash Table` `String` |
+| 3898 | [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex) | Easy | `Array` `Graph Theory` `Matrix` |
