@@ -4195,5 +4195,16 @@
       "Graph Theory",
       "Matrix"
     ]
+  },
+  {
+    "id": 3899,
+    "title": "Angles of a Triangle",
+    "title_slug": "angles-of-a-triangle",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Geometry",
+      "Math"
+    ]
   }
 ]
