@@ -4197,6 +4197,16 @@
     ]
   },
   {
+    "id": 3895,
+    "title": "Count Digit Appearances",
+    "title_slug": "count-digit-appearances",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 3898,
     "title": "Find the Degree of Each Vertex",
     "title_slug": "find-the-degree-of-each-vertex",
