@@ -3170,6 +3170,15 @@
     ]
   },
   {
+    "id": 1848,
+    "title": "Minimum Distance to the Target Element",
+    "title_slug": "minimum-distance-to-the-target-element",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 1851,
     "title": "Minimum Interval to Include Each Query",
     "title_slug": "minimum-interval-to-include-each-query",
