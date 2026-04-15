@@ -2877,6 +2877,17 @@
     ]
   },
   {
+    "id": 1232,
+    "title": "Check If It Is a Straight Line",
+    "title_slug": "check-if-it-is-a-straight-line",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Geometry",
+      "Math"
+    ]
+  },
+  {
     "id": 1248,
     "title": "Count Number of Nice Subarrays",
     "title_slug": "count-number-of-nice-subarrays",
