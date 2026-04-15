@@ -3576,6 +3576,16 @@
     ]
   },
   {
+    "id": 2515,
+    "title": "Shortest Distance to Target String in a Circular Array",
+    "title_slug": "shortest-distance-to-target-string-in-a-circular-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String"
+    ]
+  },
+  {
     "id": 2544,
     "title": "Alternating Digit Sum",
     "title_slug": "alternating-digit-sum",
