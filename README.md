@@ -376,6 +376,7 @@
 | 3761 | [Minimum Absolute Distance Between Mirror Pairs](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs) | Medium | `Array` `Hash Table` `Math` |
 | 3774 | [Absolute Difference Between Maximum and Minimum K Elements](https://leetcode.com/problems/absolute-difference-between-maximum-and-minimum-k-elements) | Easy | `Array` `Sorting` |
 | 3775 | [Reverse Words With Same Vowel Count](https://leetcode.com/problems/reverse-words-with-same-vowel-count) | Medium | `Simulation` `String` `Two Pointers` |
+| 3783 | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer) | Easy | `Math` |
 | 3784 | [Minimum Deletion Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-deletion-cost-to-make-all-characters-equal) | Medium | `Array` `Enumeration` `Hash Table` `String` |
 | 3833 | [Count Dominant Indices](https://leetcode.com/problems/count-dominant-indices) | Easy | `Array` `Enumeration` |
 | 3834 | [Merge Adjacent Equal Elements](https://leetcode.com/problems/merge-adjacent-equal-elements) | Medium | `Array` `Simulation` `Stack` |

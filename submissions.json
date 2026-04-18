@@ -4103,6 +4103,15 @@
     ]
   },
   {
+    "id": 3783,
+    "title": "Mirror Distance of an Integer",
+    "title_slug": "mirror-distance-of-an-integer",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 3784,
     "title": "Minimum Deletion Cost to Make All Characters Equal",
     "title_slug": "minimum-deletion-cost-to-make-all-characters-equal",
