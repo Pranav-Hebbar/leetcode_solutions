@@ -3247,6 +3247,17 @@
     ]
   },
   {
+    "id": 1855,
+    "title": "Maximum Distance Between a Pair of Values",
+    "title_slug": "maximum-distance-between-a-pair-of-values",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 1877,
     "title": "Minimize Maximum Pair Sum in Array",
     "title_slug": "minimize-maximum-pair-sum-in-array",
