@@ -3413,6 +3413,16 @@
     ]
   },
   {
+    "id": 2078,
+    "title": "Two Furthest Houses With Different Colors",
+    "title_slug": "two-furthest-houses-with-different-colors",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy"
+    ]
+  },
+  {
     "id": 2104,
     "title": "Sum of Subarray Ranges",
     "title_slug": "sum-of-subarray-ranges",
