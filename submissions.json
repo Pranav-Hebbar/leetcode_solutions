@@ -3576,6 +3576,17 @@
     ]
   },
   {
+    "id": 2452,
+    "title": "Words Within Two Edits of Dictionary",
+    "title_slug": "words-within-two-edits-of-dictionary",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "String",
+      "Trie"
+    ]
+  },
+  {
     "id": 2483,
     "title": "Minimum Penalty for a Shop",
     "title_slug": "minimum-penalty-for-a-shop",
