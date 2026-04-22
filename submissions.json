@@ -2311,6 +2311,18 @@
     ]
   },
   {
+    "id": 547,
+    "title": "Number of Provinces",
+    "title_slug": "number-of-provinces",
+    "difficulty": "Medium",
+    "skills": [
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Graph Theory",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 551,
     "title": "Student Attendance Record I",
     "title_slug": "student-attendance-record-i",
