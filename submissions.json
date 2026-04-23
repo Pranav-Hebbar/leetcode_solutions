@@ -3459,6 +3459,17 @@
     ]
   },
   {
+    "id": 2121,
+    "title": "Intervals Between Identical Elements",
+    "title_slug": "intervals-between-identical-elements",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 2125,
     "title": "Number of Laser Beams in a Bank",
     "title_slug": "number-of-laser-beams-in-a-bank",
