@@ -4410,5 +4410,14 @@
       "Geometry",
       "Math"
     ]
+  },
+  {
+    "id": 3908,
+    "title": "Valid Digit Number",
+    "title_slug": "valid-digit-number",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
   }
 ]
