@@ -4428,5 +4428,14 @@
     "skills": [
       "Array"
     ]
+  },
+  {
+    "id": 3912,
+    "title": "Valid Elements in an Array",
+    "title_slug": "valid-elements-in-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
   }
 ]
