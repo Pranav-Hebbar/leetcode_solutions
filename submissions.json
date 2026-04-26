@@ -4419,5 +4419,14 @@
     "skills": [
       "Math"
     ]
+  },
+  {
+    "id": 3909,
+    "title": "Compare Sums of Bitonic Parts",
+    "title_slug": "compare-sums-of-bitonic-parts",
+    "difficulty": "Medium",
+    "skills": [
+      "Array"
+    ]
   }
 ]
