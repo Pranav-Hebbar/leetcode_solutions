@@ -4437,5 +4437,16 @@
     "skills": [
       "Array"
     ]
+  },
+  {
+    "id": 3913,
+    "title": "Sort Vowels by Frequency",
+    "title_slug": "sort-vowels-by-frequency",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting",
+      "Sorting",
+      "String"
+    ]
   }
 ]
