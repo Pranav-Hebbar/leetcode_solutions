@@ -2691,6 +2691,16 @@
     ]
   },
   {
+    "id": 908,
+    "title": "Smallest Range I",
+    "title_slug": "smallest-range-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 912,
     "title": "Sort an Array",
     "title_slug": "sort-an-array",
