@@ -3437,6 +3437,18 @@
     ]
   },
   {
+    "id": 2033,
+    "title": "Minimum Operations to Make a Uni-Value Grid",
+    "title_slug": "minimum-operations-to-make-a-uni-value-grid",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math",
+      "Matrix",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2043,
     "title": "Simple Bank System",
     "title_slug": "simple-bank-system",
