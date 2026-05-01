@@ -2970,6 +2970,15 @@
     ]
   },
   {
+    "id": 1281,
+    "title": "Subtract the Product and Sum of Digits of an Integer",
+    "title_slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+    "difficulty": "Easy",
+    "skills": [
+      "Math"
+    ]
+  },
+  {
     "id": 1283,
     "title": "Find the Smallest Divisor Given a Threshold",
     "title_slug": "find-the-smallest-divisor-given-a-threshold",
