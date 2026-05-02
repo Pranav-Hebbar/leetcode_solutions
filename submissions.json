@@ -2999,6 +2999,16 @@
     ]
   },
   {
+    "id": 1295,
+    "title": "Find Numbers with Even Number of Digits",
+    "title_slug": "find-numbers-with-even-number-of-digits",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 1323,
     "title": "Maximum 69 Number",
     "title_slug": "maximum-69-number",
