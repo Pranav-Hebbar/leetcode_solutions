@@ -2628,6 +2628,16 @@
     ]
   },
   {
+    "id": 788,
+    "title": "Rotated Digits",
+    "title_slug": "rotated-digits",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Math"
+    ]
+  },
+  {
     "id": 853,
     "title": "Car Fleet",
     "title_slug": "car-fleet",
