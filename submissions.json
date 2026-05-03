@@ -4524,6 +4524,15 @@
     ]
   },
   {
+    "id": 3917,
+    "title": "Count Indices With Opposite Parity",
+    "title_slug": "count-indices-with-opposite-parity",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 3918,
     "title": "Sum of Primes Between Number and Its Reverse",
     "title_slug": "sum-of-primes-between-number-and-its-reverse",
