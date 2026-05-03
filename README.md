@@ -416,3 +416,4 @@
 | 3909 | [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts) | Medium | `Array` |
 | 3912 | [Valid Elements in an Array](https://leetcode.com/problems/valid-elements-in-an-array) | Easy | `Array` |
 | 3913 | [Sort Vowels by Frequency](https://leetcode.com/problems/sort-vowels-by-frequency) | Medium | `Counting` `Sorting` `String` |
+| 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse) | Medium | `Math` `Number Theory` |
