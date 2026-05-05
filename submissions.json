@@ -3939,6 +3939,19 @@
     ]
   },
   {
+    "id": 3179,
+    "title": "Find the N-th Value After K Seconds",
+    "title_slug": "find-the-n-th-value-after-k-seconds",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Combinatorics",
+      "Math",
+      "Prefix Sum",
+      "Simulation"
+    ]
+  },
+  {
     "id": 3190,
     "title": "Find Minimum Operations to Make All Elements Divisible by Three",
     "title_slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
