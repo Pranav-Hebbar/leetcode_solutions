@@ -2669,6 +2669,16 @@
     ]
   },
   {
+    "id": 822,
+    "title": "Card Flipping Game",
+    "title_slug": "card-flipping-game",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 853,
     "title": "Car Fleet",
     "title_slug": "car-fleet",
