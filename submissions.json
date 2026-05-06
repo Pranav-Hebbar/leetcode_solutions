@@ -2649,6 +2649,18 @@
     ]
   },
   {
+    "id": 781,
+    "title": "Rabbits in Forest",
+    "title_slug": "rabbits-in-forest",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Hash Table",
+      "Math"
+    ]
+  },
+  {
     "id": 788,
     "title": "Rotated Digits",
     "title_slug": "rotated-digits",
