@@ -4618,5 +4618,16 @@
       "Math",
       "Number Theory"
     ]
+  },
+  {
+    "id": 3921,
+    "title": "Score Validator",
+    "title_slug": "score-validator",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation",
+      "String"
+    ]
   }
 ]
