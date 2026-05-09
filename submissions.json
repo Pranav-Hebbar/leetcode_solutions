@@ -4629,5 +4629,14 @@
       "Simulation",
       "String"
     ]
+  },
+  {
+    "id": 3922,
+    "title": "Minimum Flips to Make Binary String Coherent",
+    "title_slug": "minimum-flips-to-make-binary-string-coherent",
+    "difficulty": "Medium",
+    "skills": [
+      "String"
+    ]
   }
 ]

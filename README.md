@@ -426,3 +426,4 @@
 | 3917 | [Count Indices With Opposite Parity](https://leetcode.com/problems/count-indices-with-opposite-parity) | Easy | `Array` |
 | 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse) | Medium | `Math` `Number Theory` |
 | 3921 | [Score Validator](https://leetcode.com/problems/score-validator) | Easy | `Array` `Simulation` `String` |
+| 3922 | [Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent) | Medium | `String` |
