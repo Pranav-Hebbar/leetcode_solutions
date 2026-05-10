@@ -4648,5 +4648,18 @@
       "Array",
       "Simulation"
     ]
+  },
+  {
+    "id": 3927,
+    "title": "Minimize Array Sum Using Divisible Replacements",
+    "title_slug": "minimize-array-sum-using-divisible-replacements",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Hash Table",
+      "Math",
+      "Number Theory"
+    ]
   }
 ]

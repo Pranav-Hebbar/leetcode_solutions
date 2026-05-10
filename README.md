@@ -428,3 +428,4 @@
 | 3921 | [Score Validator](https://leetcode.com/problems/score-validator) | Easy | `Array` `Simulation` `String` |
 | 3922 | [Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent) | Medium | `String` |
 | 3925 | [Concatenate Array With Reverse](https://leetcode.com/problems/concatenate-array-with-reverse) | Easy | `Array` `Simulation` |
+| 3927 | [Minimize Array Sum Using Divisible Replacements](https://leetcode.com/problems/minimize-array-sum-using-divisible-replacements) | Medium | `Array` `Greedy` `Hash Table` `Math` `Number Theory` |
