@@ -427,3 +427,4 @@
 | 3918 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse) | Medium | `Math` `Number Theory` |
 | 3921 | [Score Validator](https://leetcode.com/problems/score-validator) | Easy | `Array` `Simulation` `String` |
 | 3922 | [Minimum Flips to Make Binary String Coherent](https://leetcode.com/problems/minimum-flips-to-make-binary-string-coherent) | Medium | `String` |
+| 3925 | [Concatenate Array With Reverse](https://leetcode.com/problems/concatenate-array-with-reverse) | Easy | `Array` `Simulation` |
