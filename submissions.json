@@ -3812,6 +3812,16 @@
     ]
   },
   {
+    "id": 2553,
+    "title": "Separate the Digits in an Array",
+    "title_slug": "separate-the-digits-in-an-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  {
     "id": 2615,
     "title": "Sum of Distances",
     "title_slug": "sum-of-distances",
