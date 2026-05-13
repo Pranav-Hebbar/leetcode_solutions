@@ -2374,6 +2374,18 @@
     ]
   },
   {
+    "id": 561,
+    "title": "Array Partition",
+    "title_slug": "array-partition",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Counting Sort",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 567,
     "title": "Permutation in String",
     "title_slug": "permutation-in-string",
