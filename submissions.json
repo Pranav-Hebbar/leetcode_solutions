@@ -3877,6 +3877,17 @@
     ]
   },
   {
+    "id": 2784,
+    "title": "Check if Array is Good",
+    "title_slug": "check-if-array-is-good",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2833,
     "title": "Furthest Point From Origin",
     "title_slug": "furthest-point-from-origin",
