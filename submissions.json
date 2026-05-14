@@ -2576,6 +2576,15 @@
     ]
   },
   {
+    "id": 709,
+    "title": "To Lower Case",
+    "title_slug": "to-lower-case",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 713,
     "title": "Subarray Product Less Than K",
     "title_slug": "subarray-product-less-than-k",
