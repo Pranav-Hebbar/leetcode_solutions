@@ -1159,6 +1159,16 @@
     ]
   },
   {
+    "id": 153,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "title_slug": "find-minimum-in-rotated-sorted-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  {
     "id": 155,
     "title": "Min Stack",
     "title_slug": "min-stack",
