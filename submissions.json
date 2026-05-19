@@ -4746,5 +4746,14 @@
       "Math",
       "Number Theory"
     ]
+  },
+  {
+    "id": 3931,
+    "title": "Check Adjacent Digit Differences",
+    "title_slug": "check-adjacent-digit-differences",
+    "difficulty": "Easy",
+    "skills": [
+      "String"
+    ]
   }
 ]
