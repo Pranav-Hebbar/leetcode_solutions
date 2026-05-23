@@ -3385,6 +3385,15 @@
     ]
   },
   {
+    "id": 1752,
+    "title": "Check if Array Is Sorted and Rotated",
+    "title_slug": "check-if-array-is-sorted-and-rotated",
+    "difficulty": "Easy",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 1758,
     "title": "Minimum Changes To Make Alternating Binary String",
     "title_slug": "minimum-changes-to-make-alternating-binary-string",
