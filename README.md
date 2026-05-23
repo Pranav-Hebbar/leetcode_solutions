@@ -254,6 +254,7 @@
 | 0822 | [Card Flipping Game](https://leetcode.com/problems/card-flipping-game) | Medium | `Array` `Hash Table` |
 | 0853 | [Car Fleet](https://leetcode.com/problems/car-fleet) | Medium | `Array` `Monotonic Stack` `Sorting` `Stack` |
 | 0860 | [Lemonade Change](https://leetcode.com/problems/lemonade-change) | Easy | `Array` `Greedy` |
+| 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix) | Easy | `Array` `Matrix` `Simulation` |
 | 0868 | [Binary Gap](https://leetcode.com/problems/binary-gap) | Easy | `Bit Manipulation` |
 | 0875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas) | Medium | `Array` `Binary Search` |
 | 0876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | Easy | `Linked List` `Two Pointers` |
