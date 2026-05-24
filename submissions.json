@@ -4795,5 +4795,15 @@
       "Array",
       "Two Pointers"
     ]
+  },
+  {
+    "id": 3941,
+    "title": "Password Strength",
+    "title_slug": "password-strength",
+    "difficulty": "Medium",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
   }
 ]
