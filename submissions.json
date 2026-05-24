@@ -4787,6 +4787,16 @@
     ]
   },
   {
+    "id": 3932,
+    "title": "Count K-th Roots in a Range",
+    "title_slug": "count-k-th-roots-in-a-range",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Search",
+      "Math"
+    ]
+  },
+  {
     "id": 3936,
     "title": "Minimum Swaps to Move Zeros to End",
     "title_slug": "minimum-swaps-to-move-zeros-to-end",
