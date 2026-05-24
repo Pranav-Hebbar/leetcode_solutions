@@ -4785,5 +4785,15 @@
     "skills": [
       "String"
     ]
+  },
+  {
+    "id": 3940,
+    "title": "Limit Occurrences in Sorted Array",
+    "title_slug": "limit-occurrences-in-sorted-array",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Two Pointers"
+    ]
   }
 ]
