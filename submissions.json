@@ -4077,6 +4077,16 @@
     ]
   },
   {
+    "id": 3120,
+    "title": "Count the Number of Special Characters I",
+    "title_slug": "count-the-number-of-special-characters-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 3179,
     "title": "Find the N-th Value After K Seconds",
     "title_slug": "find-the-n-th-value-after-k-seconds",
