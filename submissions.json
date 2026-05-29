@@ -4153,6 +4153,16 @@
     ]
   },
   {
+    "id": 3300,
+    "title": "Minimum Element After Replacement With Digit Sum",
+    "title_slug": "minimum-element-after-replacement-with-digit-sum",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 3370,
     "title": "Smallest Number With All Set Bits",
     "title_slug": "smallest-number-with-all-set-bits",
