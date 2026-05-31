@@ -3715,6 +3715,17 @@
     ]
   },
   {
+    "id": 2126,
+    "title": "Destroying Asteroids",
+    "title_slug": "destroying-asteroids",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2141,
     "title": "Maximum Running Time of N Computers",
     "title_slug": "maximum-running-time-of-n-computers",
