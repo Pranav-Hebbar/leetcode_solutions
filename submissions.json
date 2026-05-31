@@ -4866,5 +4866,15 @@
       "Hash Table",
       "String"
     ]
+  },
+  {
+    "id": 3945,
+    "title": "Digit Frequency Score",
+    "title_slug": "digit-frequency-score",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "Math"
+    ]
   }
 ]
