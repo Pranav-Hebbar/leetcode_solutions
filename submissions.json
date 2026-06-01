@@ -3738,6 +3738,17 @@
     ]
   },
   {
+    "id": 2144,
+    "title": "Minimum Cost of Buying Candies With Discount",
+    "title_slug": "minimum-cost-of-buying-candies-with-discount",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2149,
     "title": "Rearrange Array Elements by Sign",
     "title_slug": "rearrange-array-elements-by-sign",
