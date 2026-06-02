@@ -4300,6 +4300,19 @@
     ]
   },
   {
+    "id": 3633,
+    "title": "Earliest Finish Time for Land and Water Rides I",
+    "title_slug": "earliest-finish-time-for-land-and-water-rides-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Greedy",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 3634,
     "title": "Minimum Removals to Balance Array",
     "title_slug": "minimum-removals-to-balance-array",
