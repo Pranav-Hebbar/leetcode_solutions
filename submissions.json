@@ -4481,6 +4481,17 @@
     ]
   },
   {
+    "id": 3751,
+    "title": "Total Waviness of Numbers in Range I",
+    "title_slug": "total-waviness-of-numbers-in-range-i",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Enumeration",
+      "Math"
+    ]
+  },
+  {
     "id": 3759,
     "title": "Count Elements With at Least K Greater Values",
     "title_slug": "count-elements-with-at-least-k-greater-values",
