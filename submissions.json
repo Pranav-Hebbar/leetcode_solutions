@@ -4945,5 +4945,17 @@
       "Dynamic Programming",
       "Enumeration"
     ]
+  },
+  {
+    "id": 3955,
+    "title": "Valid Binary Strings With Cost Limit",
+    "title_slug": "valid-binary-strings-with-cost-limit",
+    "difficulty": "Medium",
+    "skills": [
+      "Backtracking",
+      "Bit Manipulation",
+      "Enumeration",
+      "String"
+    ]
   }
 ]

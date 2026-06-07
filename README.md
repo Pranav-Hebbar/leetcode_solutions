@@ -456,3 +456,4 @@
 | 3941 | [Password Strength](https://leetcode.com/problems/password-strength) | Medium | `Hash Table` `String` |
 | 3945 | [Digit Frequency Score](https://leetcode.com/problems/digit-frequency-score) | Easy | `Hash Table` `Math` |
 | 3954 | [Sum of Compatible Numbers in Range I](https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i) | Easy | `Bit Manipulation` `Dynamic Programming` `Enumeration` |
+| 3955 | [Valid Binary Strings With Cost Limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit) | Medium | `Backtracking` `Bit Manipulation` `Enumeration` `String` |
