@@ -3772,6 +3772,17 @@
     ]
   },
   {
+    "id": 2161,
+    "title": "Partition Array According to Given Pivot",
+    "title_slug": "partition-array-according-to-given-pivot",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Simulation",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 2169,
     "title": "Count Operations to Obtain Zero",
     "title_slug": "count-operations-to-obtain-zero",
