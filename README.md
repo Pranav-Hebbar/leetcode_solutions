@@ -424,6 +424,7 @@
 | 3784 | [Minimum Deletion Cost to Make All Characters Equal](https://leetcode.com/problems/minimum-deletion-cost-to-make-all-characters-equal) | Medium | `Array` `Enumeration` `Hash Table` `String` |
 | 3833 | [Count Dominant Indices](https://leetcode.com/problems/count-dominant-indices) | Easy | `Array` `Enumeration` |
 | 3834 | [Merge Adjacent Equal Elements](https://leetcode.com/problems/merge-adjacent-equal-elements) | Medium | `Array` `Simulation` `Stack` |
+| 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping) | Easy | `Array` `Simulation` `String` |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs) | Easy | `Array` `Hash Table` `Simulation` `Sorting` |
 | 3843 | [First Element with Unique Frequency](https://leetcode.com/problems/first-element-with-unique-frequency) | Medium | `Array` `Counting` `Hash Table` |
 | 3847 | [Find the Score Difference in a Game](https://leetcode.com/problems/find-the-score-difference-in-a-game) | Medium | `Array` `Simulation` |
