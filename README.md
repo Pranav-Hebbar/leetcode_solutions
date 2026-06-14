@@ -342,6 +342,7 @@
 | 2121 | [Intervals Between Identical Elements](https://leetcode.com/problems/intervals-between-identical-elements) | Medium | `Array` `Hash Table` `Prefix Sum` |
 | 2125 | [Number of Laser Beams in a Bank](https://leetcode.com/problems/number-of-laser-beams-in-a-bank) | Medium | `Array` `Math` `Matrix` `String` |
 | 2126 | [Destroying Asteroids](https://leetcode.com/problems/destroying-asteroids) | Medium | `Array` `Greedy` `Sorting` |
+| 2130 | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list) | Medium | `Linked List` `Stack` `Two Pointers` |
 | 2141 | [Maximum Running Time of N Computers](https://leetcode.com/problems/maximum-running-time-of-n-computers) | Hard | `Array` `Binary Search` `Greedy` `Sorting` |
 | 2144 | [Minimum Cost of Buying Candies With Discount](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount) | Easy | `Array` `Greedy` `Sorting` |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) | Medium | `Array` `Simulation` `Two Pointers` |
