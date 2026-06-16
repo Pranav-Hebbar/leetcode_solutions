@@ -4330,6 +4330,16 @@
     ]
   },
   {
+    "id": 3612,
+    "title": "Process String with Special Operations I",
+    "title_slug": "process-string-with-special-operations-i",
+    "difficulty": "Medium",
+    "skills": [
+      "Simulation",
+      "String"
+    ]
+  },
+  {
     "id": 3623,
     "title": "Count Number of Trapezoids I",
     "title_slug": "count-number-of-trapezoids-i",
