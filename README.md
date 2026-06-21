@@ -469,3 +469,4 @@
 | 3954 | [Sum of Compatible Numbers in Range I](https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i) | Easy | `Bit Manipulation` `Dynamic Programming` `Enumeration` |
 | 3955 | [Valid Binary Strings With Cost Limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit) | Medium | `Backtracking` `Bit Manipulation` `Enumeration` `String` |
 | 3968 | [Maximum Manhattan Distance After All Moves](https://leetcode.com/problems/maximum-manhattan-distance-after-all-moves) | Medium | `Counting` `Math` `String` |
+| 3969 | [Valid Subarrays With Matching Sum Digits I](https://leetcode.com/problems/valid-subarrays-with-matching-sum-digits-i) | Medium | `Array` `Enumeration` `Hash Table` `Prefix Sum` `Sliding Window` |
