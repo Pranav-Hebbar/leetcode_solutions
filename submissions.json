@@ -5073,5 +5073,16 @@
       "Enumeration",
       "String"
     ]
+  },
+  {
+    "id": 3968,
+    "title": "Maximum Manhattan Distance After All Moves",
+    "title_slug": "maximum-manhattan-distance-after-all-moves",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting",
+      "Math",
+      "String"
+    ]
   }
 ]
