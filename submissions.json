@@ -2713,6 +2713,16 @@
     ]
   },
   {
+    "id": 771,
+    "title": "Jewels and Stones",
+    "title_slug": "jewels-and-stones",
+    "difficulty": "Easy",
+    "skills": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 781,
     "title": "Rabbits in Forest",
     "title_slug": "rabbits-in-forest",
