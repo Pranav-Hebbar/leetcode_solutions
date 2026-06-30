@@ -3662,6 +3662,16 @@
     ]
   },
   {
+    "id": 1967,
+    "title": "Number of Strings That Appear as Substrings in Word",
+    "title_slug": "number-of-strings-that-appear-as-substrings-in-word",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "String"
+    ]
+  },
+  {
     "id": 1975,
     "title": "Maximum Matrix Sum",
     "title_slug": "maximum-matrix-sum",
