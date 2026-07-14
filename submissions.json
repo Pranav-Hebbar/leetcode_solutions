@@ -3039,6 +3039,19 @@
     ]
   },
   {
+    "id": 1020,
+    "title": "Number of Enclaves",
+    "title_slug": "number-of-enclaves",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Matrix",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 1022,
     "title": "Sum of Root To Leaf Binary Numbers",
     "title_slug": "sum-of-root-to-leaf-binary-numbers",
