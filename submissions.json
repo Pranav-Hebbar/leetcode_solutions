@@ -4568,6 +4568,16 @@
     ]
   },
   {
+    "id": 3658,
+    "title": "GCD of Odd and Even Sums",
+    "title_slug": "gcd-of-odd-and-even-sums",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Number Theory"
+    ]
+  },
+  {
     "id": 3689,
     "title": "Maximum Total Subarray Value I",
     "title_slug": "maximum-total-subarray-value-i",
