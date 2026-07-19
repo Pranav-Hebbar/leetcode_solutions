@@ -5345,5 +5345,16 @@
       "Math",
       "Simulation"
     ]
+  },
+  {
+    "id": 3992,
+    "title": "Rearrange String to Avoid Character Pair",
+    "title_slug": "rearrange-string-to-avoid-character-pair",
+    "difficulty": "Easy",
+    "skills": [
+      "Sorting",
+      "String",
+      "Two Pointers"
+    ]
   }
 ]
