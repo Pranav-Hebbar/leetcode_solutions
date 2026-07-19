@@ -2842,6 +2842,20 @@
     ]
   },
   {
+    "id": 802,
+    "title": "Find Eventual Safe States",
+    "title_slug": "find-eventual-safe-states",
+    "difficulty": "Medium",
+    "skills": [
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Graph Theory",
+      "Kosaraju's Algorithm",
+      "Tarjan's SCC Algorithm",
+      "Topological Sort"
+    ]
+  },
+  {
     "id": 822,
     "title": "Card Flipping Game",
     "title_slug": "card-flipping-game",
