@@ -5356,5 +5356,15 @@
       "String",
       "Two Pointers"
     ]
+  },
+  {
+    "id": 3993,
+    "title": "Maximum Value of an Alternating Sequence",
+    "title_slug": "maximum-value-of-an-alternating-sequence",
+    "difficulty": "Medium",
+    "skills": [
+      "Greedy",
+      "Math"
+    ]
   }
 ]
