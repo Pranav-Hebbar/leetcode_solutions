@@ -3187,6 +3187,17 @@
     ]
   },
   {
+    "id": 1091,
+    "title": "Shortest Path in Binary Matrix",
+    "title_slug": "shortest-path-in-binary-matrix",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Matrix"
+    ]
+  },
+  {
     "id": 1189,
     "title": "Maximum Number of Balloons",
     "title_slug": "maximum-number-of-balloons",
