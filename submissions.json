@@ -2646,6 +2646,19 @@
     ]
   },
   {
+    "id": 695,
+    "title": "Max Area of Island",
+    "title_slug": "max-area-of-island",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Matrix",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 700,
     "title": "Search in a Binary Search Tree",
     "title_slug": "search-in-a-binary-search-tree",
