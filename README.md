@@ -39,6 +39,7 @@
 | 0037 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver) | Hard | `Algorithm X` `Array` `Backtracking` `Dancing Links` `Hash Table` `Matrix` |
 | 0039 | [Combination Sum](https://leetcode.com/problems/combination-sum) | Medium | `Array` `Backtracking` |
 | 0040 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii) | Medium | `Array` `Backtracking` |
+| 0041 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive) | Hard | `Array` `Hash Table` |
 | 0042 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water) | Hard | `Array` `Dynamic Programming` `Monotonic Stack` `Stack` `Two Pointers` |
 | 0043 | [Multiply Strings](https://leetcode.com/problems/multiply-strings) | Medium | `Math` `Simulation` `String` |
 | 0045 | [Jump Game II](https://leetcode.com/problems/jump-game-ii) | Medium | `Array` `Dynamic Programming` `Greedy` |

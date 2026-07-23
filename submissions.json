@@ -352,6 +352,16 @@
     ]
   },
   {
+    "id": 41,
+    "title": "First Missing Positive",
+    "title_slug": "first-missing-positive",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 42,
     "title": "Trapping Rain Water",
     "title_slug": "trapping-rain-water",
