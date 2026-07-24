@@ -3144,6 +3144,17 @@
     ]
   },
   {
+    "id": 953,
+    "title": "Verifying an Alien Dictionary",
+    "title_slug": "verifying-an-alien-dictionary",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "String"
+    ]
+  },
+  {
     "id": 961,
     "title": "N-Repeated Element in Size 2N Array",
     "title_slug": "n-repeated-element-in-size-2n-array",
