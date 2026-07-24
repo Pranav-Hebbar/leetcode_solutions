@@ -2664,6 +2664,17 @@
     ]
   },
   {
+    "id": 680,
+    "title": "Valid Palindrome II",
+    "title_slug": "valid-palindrome-ii",
+    "difficulty": "Easy",
+    "skills": [
+      "Greedy",
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 692,
     "title": "Top K Frequent Words",
     "title_slug": "top-k-frequent-words",
