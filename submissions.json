@@ -2664,6 +2664,20 @@
     ]
   },
   {
+    "id": 658,
+    "title": "Find K Closest Elements",
+    "title_slug": "find-k-closest-elements",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Heap (Priority Queue)",
+      "Sliding Window",
+      "Sorting",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 680,
     "title": "Valid Palindrome II",
     "title_slug": "valid-palindrome-ii",
