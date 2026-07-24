@@ -3716,6 +3716,16 @@
     ]
   },
   {
+    "id": 1768,
+    "title": "Merge Strings Alternately",
+    "title_slug": "merge-strings-alternately",
+    "difficulty": "Easy",
+    "skills": [
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 1781,
     "title": "Sum of Beauty of All Substrings",
     "title_slug": "sum-of-beauty-of-all-substrings",
