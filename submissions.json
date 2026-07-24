@@ -2329,6 +2329,18 @@
     ]
   },
   {
+    "id": 463,
+    "title": "Island Perimeter",
+    "title_slug": "island-perimeter",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Matrix"
+    ]
+  },
+  {
     "id": 476,
     "title": "Number Complement",
     "title_slug": "number-complement",

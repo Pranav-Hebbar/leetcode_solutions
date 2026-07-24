@@ -214,6 +214,7 @@
 | 0459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern) | Easy | `Knuth–Morris–Pratt Algorithm` `String` `String Matching` `Z Algorithm` |
 | 0460 | [LFU Cache](https://leetcode.com/problems/lfu-cache) | Hard | `Design` `Doubly-Linked List` `Hash Table` `Linked List` |
 | 0461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance) | Easy | `Bit Manipulation` |
+| 0463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter) | Easy | `Array` `Breadth-First Search` `Depth-First Search` `Matrix` |
 | 0476 | [Number Complement](https://leetcode.com/problems/number-complement) | Easy | `Bit Manipulation` |
 | 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | Easy | `Array` |
 | 0492 | [Construct the Rectangle](https://leetcode.com/problems/construct-the-rectangle) | Easy | `Math` |
