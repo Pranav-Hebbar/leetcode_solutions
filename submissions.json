@@ -3021,6 +3021,19 @@
     ]
   },
   {
+    "id": 881,
+    "title": "Boats to Save People",
+    "title_slug": "boats-to-save-people",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting",
+      "Timsort",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 901,
     "title": "Online Stock Span",
     "title_slug": "online-stock-span",
