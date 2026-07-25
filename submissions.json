@@ -3121,6 +3121,19 @@
     ]
   },
   {
+    "id": 918,
+    "title": "Maximum Sum Circular Subarray",
+    "title_slug": "maximum-sum-circular-subarray",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Dynamic Programming",
+      "Monotonic Queue",
+      "Queue"
+    ]
+  },
+  {
     "id": 930,
     "title": "Binary Subarrays With Sum",
     "title_slug": "binary-subarrays-with-sum",
