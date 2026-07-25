@@ -2651,6 +2651,17 @@
     ]
   },
   {
+    "id": 649,
+    "title": "Dota2 Senate",
+    "title_slug": "dota2-senate",
+    "difficulty": "Medium",
+    "skills": [
+      "Greedy",
+      "Queue",
+      "String"
+    ]
+  },
+  {
     "id": 653,
     "title": "Two Sum IV - Input is a BST",
     "title_slug": "two-sum-iv-input-is-a-bst",

@@ -243,6 +243,7 @@
 | 0622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue) | Medium | `Array` `Design` `Linked List` `Queue` |
 | 0633 | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers) | Medium | `Binary Search` `Math` `Two Pointers` |
 | 0645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch) | Easy | `Array` `Bit Manipulation` `Hash Table` `Sorting` |
+| 0649 | [Dota2 Senate](https://leetcode.com/problems/dota2-senate) | Medium | `Greedy` `Queue` `String` |
 | 0653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst) | Easy | `Binary Search Tree` `Binary Tree` `Breadth-First Search` `Depth-First Search` `Hash Table` `Tree` `Two Pointers` |
 | 0657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin) | Easy | `Simulation` `String` |
 | 0658 | [Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements) | Medium | `Array` `Binary Search` `Heap (Priority Queue)` `Sliding Window` `Sorting` `Two Pointers` |
