@@ -4702,6 +4702,16 @@
     ]
   },
   {
+    "id": 3536,
+    "title": "Maximum Product of Two Digits",
+    "title_slug": "maximum-product-of-two-digits",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "Sorting"
+    ]
+  },
+  {
     "id": 3546,
     "title": "Equal Sum Grid Partition I",
     "title_slug": "equal-sum-grid-partition-i",
