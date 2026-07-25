@@ -3887,6 +3887,20 @@
     ]
   },
   {
+    "id": 1863,
+    "title": "Sum of All Subset XOR Totals",
+    "title_slug": "sum-of-all-subset-xor-totals",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Backtracking",
+      "Bit Manipulation",
+      "Combinatorics",
+      "Enumeration",
+      "Math"
+    ]
+  },
+  {
     "id": 1877,
     "title": "Minimize Maximum Pair Sum in Array",
     "title_slug": "minimize-maximum-pair-sum-in-array",
