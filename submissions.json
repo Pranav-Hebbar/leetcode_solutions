@@ -3890,6 +3890,17 @@
     ]
   },
   {
+    "id": 1834,
+    "title": "Single-Threaded CPU",
+    "title_slug": "single-threaded-cpu",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Heap (Priority Queue)",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1848,
     "title": "Minimum Distance to the Target Element",
     "title_slug": "minimum-distance-to-the-target-element",
