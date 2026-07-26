@@ -516,4 +516,5 @@
 | 3992 | [Rearrange String to Avoid Character Pair](https://leetcode.com/problems/rearrange-string-to-avoid-character-pair) | Easy | `Sorting` `String` `Two Pointers` |
 | 3993 | [Maximum Value of an Alternating Sequence](https://leetcode.com/problems/maximum-value-of-an-alternating-sequence) | Medium | `Greedy` `Math` |
 | 3997 | [Count Dominant Nodes in a Binary Tree](https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree) | Medium | `Binary Tree` `Depth-First Search` `Tree` |
+| 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | Easy | `Greedy` `Math` |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series) | Medium | `Array` `Two Pointers` |

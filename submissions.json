@@ -5634,6 +5634,16 @@
     ]
   },
   {
+    "id": 4000,
+    "title": "Largest Integer With Given Digit Sum",
+    "title_slug": "largest-integer-with-given-digit-sum",
+    "difficulty": "Easy",
+    "skills": [
+      "Greedy",
+      "Math"
+    ]
+  },
+  {
     "id": 4001,
     "title": "Aggregate Two Time Series",
     "title_slug": "aggregate-two-time-series",
