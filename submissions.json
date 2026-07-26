@@ -3399,6 +3399,18 @@
     ]
   },
   {
+    "id": 1071,
+    "title": "Greatest Common Divisor of Strings",
+    "title_slug": "greatest-common-divisor-of-strings",
+    "difficulty": "Easy",
+    "skills": [
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Math",
+      "String"
+    ]
+  },
+  {
     "id": 1091,
     "title": "Shortest Path in Binary Matrix",
     "title_slug": "shortest-path-in-binary-matrix",
