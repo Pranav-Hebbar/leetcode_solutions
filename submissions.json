@@ -5632,5 +5632,15 @@
       "Depth-First Search",
       "Tree"
     ]
+  },
+  {
+    "id": 4001,
+    "title": "Aggregate Two Time Series",
+    "title_slug": "aggregate-two-time-series",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Two Pointers"
+    ]
   }
 ]
