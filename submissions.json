@@ -2628,6 +2628,17 @@
     ]
   },
   {
+    "id": 628,
+    "title": "Maximum Product of Three Numbers",
+    "title_slug": "maximum-product-of-three-numbers",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math",
+      "Sorting"
+    ]
+  },
+  {
     "id": 633,
     "title": "Sum of Square Numbers",
     "title_slug": "sum-of-square-numbers",
