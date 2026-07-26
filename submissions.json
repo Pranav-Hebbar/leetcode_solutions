@@ -4526,6 +4526,17 @@
     ]
   },
   {
+    "id": 2807,
+    "title": "Insert Greatest Common Divisors in Linked List",
+    "title_slug": "insert-greatest-common-divisors-in-linked-list",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List",
+      "Math",
+      "Number Theory"
+    ]
+  },
+  {
     "id": 2833,
     "title": "Furthest Point From Origin",
     "title_slug": "furthest-point-from-origin",
