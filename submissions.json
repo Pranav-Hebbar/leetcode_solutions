@@ -3042,6 +3042,18 @@
     ]
   },
   {
+    "id": 846,
+    "title": "Hand of Straights",
+    "title_slug": "hand-of-straights",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
+  {
     "id": 853,
     "title": "Car Fleet",
     "title_slug": "car-fleet",
