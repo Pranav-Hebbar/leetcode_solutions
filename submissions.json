@@ -4028,6 +4028,16 @@
     ]
   },
   {
+    "id": 1899,
+    "title": "Merge Triplets to Form Target Triplet",
+    "title_slug": "merge-triplets-to-form-target-triplet",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy"
+    ]
+  },
+  {
     "id": 1901,
     "title": "Find a Peak Element II",
     "title_slug": "find-a-peak-element-ii",
