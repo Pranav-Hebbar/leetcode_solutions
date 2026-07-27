@@ -2950,6 +2950,18 @@
     ]
   },
   {
+    "id": 763,
+    "title": "Partition Labels",
+    "title_slug": "partition-labels",
+    "difficulty": "Medium",
+    "skills": [
+      "Greedy",
+      "Hash Table",
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 771,
     "title": "Jewels and Stones",
     "title_slug": "jewels-and-stones",
