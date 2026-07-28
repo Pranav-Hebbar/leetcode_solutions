@@ -3675,6 +3675,17 @@
     ]
   },
   {
+    "id": 1405,
+    "title": "Longest Happy String",
+    "title_slug": "longest-happy-string",
+    "difficulty": "Medium",
+    "skills": [
+      "Greedy",
+      "Heap (Priority Queue)",
+      "String"
+    ]
+  },
+  {
     "id": 1415,
     "title": "The k-th Lexicographical String of All Happy Strings of Length n",
     "title_slug": "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n",
