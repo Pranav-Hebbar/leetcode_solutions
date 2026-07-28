@@ -2073,6 +2073,16 @@
     ]
   },
   {
+    "id": 371,
+    "title": "Sum of Two Integers",
+    "title_slug": "sum-of-two-integers",
+    "difficulty": "Medium",
+    "skills": [
+      "Bit Manipulation",
+      "Math"
+    ]
+  },
+  {
     "id": 374,
     "title": "Guess Number Higher or Lower",
     "title_slug": "guess-number-higher-or-lower",
