@@ -4842,6 +4842,17 @@
     ]
   },
   {
+    "id": 3517,
+    "title": "Smallest Palindromic Rearrangement I",
+    "title_slug": "smallest-palindromic-rearrangement-i",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting Sort",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 3536,
     "title": "Maximum Product of Two Digits",
     "title_slug": "maximum-product-of-two-digits",
