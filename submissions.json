@@ -3470,6 +3470,19 @@
     ]
   },
   {
+    "id": 1094,
+    "title": "Car Pooling",
+    "title_slug": "car-pooling",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Heap (Priority Queue)",
+      "Prefix Sum",
+      "Simulation",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1189,
     "title": "Maximum Number of Balloons",
     "title_slug": "maximum-number-of-balloons",
