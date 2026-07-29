@@ -3250,6 +3250,19 @@
     ]
   },
   {
+    "id": 947,
+    "title": "Most Stones Removed with Same Row or Column",
+    "title_slug": "most-stones-removed-with-same-row-or-column",
+    "difficulty": "Medium",
+    "skills": [
+      "Bipartite Graph",
+      "Depth-First Search",
+      "Graph Theory",
+      "Hash Table",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 953,
     "title": "Verifying an Alien Dictionary",
     "title_slug": "verifying-an-alien-dictionary",
