@@ -4741,6 +4741,17 @@
     ]
   },
   {
+    "id": 3014,
+    "title": "Minimum Number of Pushes to Type Word I",
+    "title_slug": "minimum-number-of-pushes-to-type-word-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Greedy",
+      "Math",
+      "String"
+    ]
+  },
+  {
     "id": 3070,
     "title": "Count Submatrices with Top-Left Element and Sum Less Than k",
     "title_slug": "count-submatrices-with-top-left-element-and-sum-less-than-k",
