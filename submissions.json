@@ -4752,6 +4752,19 @@
     ]
   },
   {
+    "id": 3016,
+    "title": "Minimum Number of Pushes to Type Word II",
+    "title_slug": "minimum-number-of-pushes-to-type-word-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Counting",
+      "Greedy",
+      "Hash Table",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 3070,
     "title": "Count Submatrices with Top-Left Element and Sum Less Than k",
     "title_slug": "count-submatrices-with-top-left-element-and-sum-less-than-k",
