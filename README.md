@@ -77,6 +77,7 @@
 | 0085 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle) | Hard | `Array` `Dynamic Programming` `Matrix` `Monotonic Stack` `Stack` |
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array) | Easy | `Array` `Sorting` `Two Pointers` |
 | 0090 | [Subsets II](https://leetcode.com/problems/subsets-ii) | Medium | `Array` `Backtracking` `Bit Manipulation` |
+| 0091 | [Decode Ways](https://leetcode.com/problems/decode-ways) | Medium | `Dynamic Programming` `String` |
 | 0092 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii) | Medium | `Linked List` |
 | 0094 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal) | Easy | `Binary Tree` `Depth-First Search` `Stack` `Tree` |
 | 0096 | [Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees) | Medium | `Binary Search Tree` `Binary Tree` `Dynamic Programming` `Math` `Tree` |
