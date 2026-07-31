@@ -2749,6 +2749,17 @@
     ]
   },
   {
+    "id": 647,
+    "title": "Palindromic Substrings",
+    "title_slug": "palindromic-substrings",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 649,
     "title": "Dota2 Senate",
     "title_slug": "dota2-senate",
