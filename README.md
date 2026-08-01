@@ -177,6 +177,7 @@
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number) | Easy | `Array` `Binary Search` `Bit Manipulation` `Hash Table` `Math` `Sorting` |
 | 0275 | [H-Index II](https://leetcode.com/problems/h-index-ii) | Medium | `Array` `Binary Search` |
 | 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | Easy | `Binary Search` `Interactive` |
+| 0279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares) | Medium | `Breadth-First Search` `Complete Knapsack` `Dynamic Programming` `Knapsack Problem` `Math` |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes) | Easy | `Array` `Two Pointers` |
 | 0287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | Medium | `Array` `Binary Search` `Bit Manipulation` `Floyd's Cycle Finding Algorithm` `Pigeonhole Principle` `Two Pointers` |
 | 0292 | [Nim Game](https://leetcode.com/problems/nim-game) | Easy | `Brainteaser` `Game Theory` `Impartial Game` `Math` `Minimax` `Nim Game` |

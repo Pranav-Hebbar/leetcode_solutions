@@ -1901,6 +1901,19 @@
     ]
   },
   {
+    "id": 279,
+    "title": "Perfect Squares",
+    "title_slug": "perfect-squares",
+    "difficulty": "Medium",
+    "skills": [
+      "Breadth-First Search",
+      "Complete Knapsack",
+      "Dynamic Programming",
+      "Knapsack Problem",
+      "Math"
+    ]
+  },
+  {
     "id": 283,
     "title": "Move Zeroes",
     "title_slug": "move-zeroes",
