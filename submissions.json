@@ -5920,6 +5920,16 @@
     ]
   },
   {
+    "id": 3986,
+    "title": "Number of Elapsed Seconds Between Two Times",
+    "title_slug": "number-of-elapsed-seconds-between-two-times",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "String"
+    ]
+  },
+  {
     "id": 3987,
     "title": "Minimum Total Cost to Process All Elements",
     "title_slug": "minimum-total-cost-to-process-all-elements",
