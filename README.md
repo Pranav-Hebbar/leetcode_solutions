@@ -299,6 +299,7 @@
 | 0868 | [Binary Gap](https://leetcode.com/problems/binary-gap) | Easy | `Bit Manipulation` |
 | 0875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas) | Medium | `Array` `Binary Search` |
 | 0876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | Easy | `Linked List` `Two Pointers` |
+| 0877 | [Stone Game](https://leetcode.com/problems/stone-game) | Medium | `Array` `Dynamic Programming` `Game Theory` `Math` `Minimax` `Zero-Sum Game` |
 | 0881 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people) | Medium | `Array` `Greedy` `Sorting` `Timsort` `Two Pointers` |
 | 0901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | Medium | `Data Stream` `Design` `Monotonic Stack` `Stack` |
 | 0907 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums) | Medium | `Array` `Dynamic Programming` `Monotonic Stack` `Stack` |

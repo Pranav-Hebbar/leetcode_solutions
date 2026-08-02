@@ -3284,6 +3284,20 @@
     ]
   },
   {
+    "id": 877,
+    "title": "Stone Game",
+    "title_slug": "stone-game",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Game Theory",
+      "Math",
+      "Minimax",
+      "Zero-Sum Game"
+    ]
+  },
+  {
     "id": 881,
     "title": "Boats to Save People",
     "title_slug": "boats-to-save-people",
