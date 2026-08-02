@@ -1017,6 +1017,16 @@
     ]
   },
   {
+    "id": 119,
+    "title": "Pascal's Triangle II",
+    "title_slug": "pascals-triangle-ii",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  {
     "id": 120,
     "title": "Triangle",
     "title_slug": "triangle",
