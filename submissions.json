@@ -2623,6 +2623,18 @@
     ]
   },
   {
+    "id": 518,
+    "title": "Coin Change II",
+    "title_slug": "coin-change-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Complete Knapsack",
+      "Dynamic Programming",
+      "Knapsack Problem"
+    ]
+  },
+  {
     "id": 520,
     "title": "Detect Capital",
     "title_slug": "detect-capital",
