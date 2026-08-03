@@ -2098,6 +2098,19 @@
     ]
   },
   {
+    "id": 337,
+    "title": "House Robber III",
+    "title_slug": "house-robber-iii",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Tree",
+      "DP on Trees",
+      "Depth-First Search",
+      "Dynamic Programming",
+      "Tree"
+    ]
+  },
+  {
     "id": 338,
     "title": "Counting Bits",
     "title_slug": "counting-bits",
