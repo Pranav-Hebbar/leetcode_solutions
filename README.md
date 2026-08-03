@@ -238,6 +238,7 @@
 | 0494 | [Target Sum](https://leetcode.com/problems/target-sum) | Medium | `0-1 Knapsack` `Array` `Backtracking` `Dynamic Programming` `Knapsack Problem` |
 | 0495 | [Teemo Attacking](https://leetcode.com/problems/teemo-attacking) | Easy | `Array` `Simulation` |
 | 0496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i) | Easy | `Array` `Hash Table` `Monotonic Stack` `Stack` |
+| 0502 | [IPO](https://leetcode.com/problems/ipo) | Hard | `Array` `Greedy` `Heap (Priority Queue)` `Sorting` |
 | 0503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii) | Medium | `Array` `Monotonic Stack` `Stack` |
 | 0504 | [Base 7](https://leetcode.com/problems/base-7) | Easy | `Math` `String` |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number) | Easy | `Math` |

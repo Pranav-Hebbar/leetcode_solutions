@@ -2594,6 +2594,18 @@
     ]
   },
   {
+    "id": 502,
+    "title": "IPO",
+    "title_slug": "ipo",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Heap (Priority Queue)",
+      "Sorting"
+    ]
+  },
+  {
     "id": 503,
     "title": "Next Greater Element II",
     "title_slug": "next-greater-element-ii",
