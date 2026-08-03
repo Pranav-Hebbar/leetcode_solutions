@@ -3366,6 +3366,18 @@
     ]
   },
   {
+    "id": 895,
+    "title": "Maximum Frequency Stack",
+    "title_slug": "maximum-frequency-stack",
+    "difficulty": "Hard",
+    "skills": [
+      "Design",
+      "Hash Table",
+      "Ordered Set",
+      "Stack"
+    ]
+  },
+  {
     "id": 901,
     "title": "Online Stock Span",
     "title_slug": "online-stock-span",
