@@ -2541,6 +2541,19 @@
     ]
   },
   {
+    "id": 473,
+    "title": "Matchsticks to Square",
+    "title_slug": "matchsticks-to-square",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Backtracking",
+      "Bit Manipulation",
+      "Bitmask",
+      "Dynamic Programming"
+    ]
+  },
+  {
     "id": 476,
     "title": "Number Complement",
     "title_slug": "number-complement",

@@ -233,6 +233,7 @@
 | 0460 | [LFU Cache](https://leetcode.com/problems/lfu-cache) | Hard | `Design` `Doubly-Linked List` `Hash Table` `Linked List` |
 | 0461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance) | Easy | `Bit Manipulation` |
 | 0463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter) | Easy | `Array` `Breadth-First Search` `Depth-First Search` `Matrix` |
+| 0473 | [Matchsticks to Square](https://leetcode.com/problems/matchsticks-to-square) | Medium | `Array` `Backtracking` `Bit Manipulation` `Bitmask` `Dynamic Programming` |
 | 0476 | [Number Complement](https://leetcode.com/problems/number-complement) | Easy | `Bit Manipulation` |
 | 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | Easy | `Array` |
 | 0492 | [Construct the Rectangle](https://leetcode.com/problems/construct-the-rectangle) | Easy | `Math` |
