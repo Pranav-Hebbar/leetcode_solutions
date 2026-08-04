@@ -2394,6 +2394,18 @@
     ]
   },
   {
+    "id": 427,
+    "title": "Construct Quad Tree",
+    "title_slug": "construct-quad-tree",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Matrix",
+      "Tree"
+    ]
+  },
+  {
     "id": 434,
     "title": "Number of Segments in a String",
     "title_slug": "number-of-segments-in-a-string",
