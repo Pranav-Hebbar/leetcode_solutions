@@ -3873,6 +3873,17 @@
     ]
   },
   {
+    "id": 1325,
+    "title": "Delete Leaves With a Given Value",
+    "title_slug": "delete-leaves-with-a-given-value",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Tree",
+      "Depth-First Search",
+      "Tree"
+    ]
+  },
+  {
     "id": 1331,
     "title": "Rank Transform of an Array",
     "title_slug": "rank-transform-of-an-array",
