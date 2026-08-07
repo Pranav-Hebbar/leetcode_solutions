@@ -2068,6 +2068,18 @@
     ]
   },
   {
+    "id": 310,
+    "title": "Minimum Height Trees",
+    "title_slug": "minimum-height-trees",
+    "difficulty": "Medium",
+    "skills": [
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Graph Theory",
+      "Topological Sort"
+    ]
+  },
+  {
     "id": 319,
     "title": "Bulb Switcher",
     "title_slug": "bulb-switcher",
