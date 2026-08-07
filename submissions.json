@@ -4029,6 +4029,20 @@
     ]
   },
   {
+    "id": 1334,
+    "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+    "title_slug": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+    "difficulty": "Medium",
+    "skills": [
+      "Bellman–Ford Algorithm",
+      "Dijkstra's Algorithm",
+      "Dynamic Programming",
+      "Floyd–Warshall Algorithm",
+      "Graph Theory",
+      "Shortest Path"
+    ]
+  },
+  {
     "id": 1342,
     "title": "Number of Steps to Reduce a Number to Zero",
     "title_slug": "number-of-steps-to-reduce-a-number-to-zero",
