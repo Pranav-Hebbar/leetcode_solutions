@@ -2328,6 +2328,23 @@
     ]
   },
   {
+    "id": 399,
+    "title": "Evaluate Division",
+    "title_slug": "evaluate-division",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Bellman–Ford Algorithm",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Floyd–Warshall Algorithm",
+      "Graph Theory",
+      "Shortest Path",
+      "String",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 401,
     "title": "Binary Watch",
     "title_slug": "binary-watch",
