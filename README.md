@@ -278,6 +278,7 @@
 | 0658 | [Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements) | Medium | `Array` `Binary Search` `Heap (Priority Queue)` `Sliding Window` `Sorting` `Two Pointers` |
 | 0680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii) | Easy | `Greedy` `String` `Two Pointers` |
 | 0682 | [Baseball Game](https://leetcode.com/problems/baseball-game) | Easy | `Array` `Simulation` `Stack` |
+| 0684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection) | Medium | `Breadth-First Search` `Depth-First Search` `Graph Theory` `Union-Find` |
 | 0692 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words) | Medium | `Array` `Bucket Sort` `Counting` `Hash Table` `Heap (Priority Queue)` `Sorting` `String` `Trie` |
 | 0693 | [Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits) | Easy | `Bit Manipulation` |
 | 0695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island) | Medium | `Array` `Breadth-First Search` `Depth-First Search` `Matrix` `Union-Find` |
