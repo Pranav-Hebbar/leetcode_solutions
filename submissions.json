@@ -3908,6 +3908,18 @@
     ]
   },
   {
+    "id": 1049,
+    "title": "Last Stone Weight II",
+    "title_slug": "last-stone-weight-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "0-1 Knapsack",
+      "Array",
+      "Dynamic Programming",
+      "Knapsack Problem"
+    ]
+  },
+  {
     "id": 1071,
     "title": "Greatest Common Divisor of Strings",
     "title_slug": "greatest-common-divisor-of-strings",
