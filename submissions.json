@@ -2184,6 +2184,16 @@
     ]
   },
   {
+    "id": 343,
+    "title": "Integer Break",
+    "title_slug": "integer-break",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Math"
+    ]
+  },
+  {
     "id": 344,
     "title": "Reverse String",
     "title_slug": "reverse-string",
