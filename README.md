@@ -582,3 +582,4 @@
 | 3997 | [Count Dominant Nodes in a Binary Tree](https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree) | Medium | `Binary Tree` `Depth-First Search` `Tree` |
 | 4000 | [Largest Integer With Given Digit Sum](https://leetcode.com/problems/largest-integer-with-given-digit-sum) | Easy | `Greedy` `Math` |
 | 4001 | [Aggregate Two Time Series](https://leetcode.com/problems/aggregate-two-time-series) | Medium | `Array` `Two Pointers` |
+| 4014 | [Minimum Total Price After Applying Discounts](https://leetcode.com/problems/minimum-total-price-after-applying-discounts) | Medium | `Array` `Greedy` `Sorting` `Two Pointers` |

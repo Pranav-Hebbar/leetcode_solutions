@@ -6401,5 +6401,17 @@
       "Array",
       "Two Pointers"
     ]
+  },
+  {
+    "id": 4014,
+    "title": "Minimum Total Price After Applying Discounts",
+    "title_slug": "minimum-total-price-after-applying-discounts",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting",
+      "Two Pointers"
+    ]
   }
 ]
