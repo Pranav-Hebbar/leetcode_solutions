@@ -3096,6 +3096,18 @@
     ]
   },
   {
+    "id": 662,
+    "title": "Maximum Width of Binary Tree",
+    "title_slug": "maximum-width-of-binary-tree",
+    "difficulty": "Medium",
+    "skills": [
+      "Binary Tree",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Tree"
+    ]
+  },
+  {
     "id": 680,
     "title": "Valid Palindrome II",
     "title_slug": "valid-palindrome-ii",
