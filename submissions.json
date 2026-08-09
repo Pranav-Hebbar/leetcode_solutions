@@ -6415,6 +6415,18 @@
     ]
   },
   {
+    "id": 4010,
+    "title": "Maximize Pair Strength Using GCD",
+    "title_slug": "maximize-pair-strength-using-gcd",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Enumeration",
+      "Math",
+      "Number Theory"
+    ]
+  },
+  {
     "id": 4014,
     "title": "Minimum Total Price After Applying Discounts",
     "title_slug": "minimum-total-price-after-applying-discounts",
