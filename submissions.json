@@ -4764,6 +4764,19 @@
     ]
   },
   {
+    "id": 2013,
+    "title": "Detect Squares",
+    "title_slug": "detect-squares",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Counting",
+      "Data Stream",
+      "Design",
+      "Hash Table"
+    ]
+  },
+  {
     "id": 2033,
     "title": "Minimum Operations to Make a Uni-Value Grid",
     "title_slug": "minimum-operations-to-make-a-uni-value-grid",
