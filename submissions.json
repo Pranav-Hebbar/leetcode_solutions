@@ -2963,6 +2963,17 @@
     ]
   },
   {
+    "id": 583,
+    "title": "Delete Operation for Two Strings",
+    "title_slug": "delete-operation-for-two-strings",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Longest Common Subsequence",
+      "String"
+    ]
+  },
+  {
     "id": 593,
     "title": "Valid Square",
     "title_slug": "valid-square",
