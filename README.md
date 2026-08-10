@@ -358,6 +358,7 @@
 | 1049 | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii) | Medium | `0-1 Knapsack` `Array` `Dynamic Programming` `Knapsack Problem` |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) | Easy | `Euclidean Algorithm` `Greatest Common Divisor` `Math` `String` |
 | 1091 | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix) | Medium | `Array` `Breadth-First Search` `Matrix` |
+| 1092 | [Shortest Common Supersequence ](https://leetcode.com/problems/shortest-common-supersequence) | Hard | `Dynamic Programming` `Longest Common Subsequence` `String` |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling) | Medium | `Array` `Heap (Priority Queue)` `Prefix Sum` `Simulation` `Sorting` |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number) | Easy | `Dynamic Programming` `Math` `Memoization` |
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence) | Medium | `Dynamic Programming` `Longest Common Subsequence` `String` |
