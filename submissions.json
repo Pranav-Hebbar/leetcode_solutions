@@ -4109,6 +4109,16 @@
     ]
   },
   {
+    "id": 1312,
+    "title": "Minimum Insertion Steps to Make a String Palindrome",
+    "title_slug": "minimum-insertion-steps-to-make-a-string-palindrome",
+    "difficulty": "Hard",
+    "skills": [
+      "Dynamic Programming",
+      "String"
+    ]
+  },
+  {
     "id": 1319,
     "title": "Number of Operations to Make Network Connected",
     "title_slug": "number-of-operations-to-make-network-connected",
