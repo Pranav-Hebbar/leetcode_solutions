@@ -255,6 +255,7 @@
 | 0504 | [Base 7](https://leetcode.com/problems/base-7) | Easy | `Math` `String` |
 | 0507 | [Perfect Number](https://leetcode.com/problems/perfect-number) | Easy | `Math` |
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | Easy | `Dynamic Programming` `Math` `Memoization` `Recursion` |
+| 0516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence) | Medium | `Dynamic Programming` `String` |
 | 0518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii) | Medium | `Array` `Complete Knapsack` `Dynamic Programming` `Knapsack Problem` |
 | 0520 | [Detect Capital](https://leetcode.com/problems/detect-capital) | Easy | `String` |
 | 0539 | [Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference) | Medium | `Array` `Math` `Sorting` `String` |
