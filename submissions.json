@@ -2070,6 +2070,18 @@
     ]
   },
   {
+    "id": 300,
+    "title": "Longest Increasing Subsequence",
+    "title_slug": "longest-increasing-subsequence",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Dynamic Programming",
+      "Longest Increasing Subsequence"
+    ]
+  },
+  {
     "id": 303,
     "title": "Range Sum Query - Immutable",
     "title_slug": "range-sum-query-immutable",
