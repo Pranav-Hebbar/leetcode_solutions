@@ -4048,6 +4048,21 @@
     ]
   },
   {
+    "id": 1140,
+    "title": "Stone Game II",
+    "title_slug": "stone-game-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Game Theory",
+      "Math",
+      "Minimax",
+      "Prefix Sum",
+      "Zero-Sum Game"
+    ]
+  },
+  {
     "id": 1143,
     "title": "Longest Common Subsequence",
     "title_slug": "longest-common-subsequence",
