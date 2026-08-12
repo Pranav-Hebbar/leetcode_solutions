@@ -5177,6 +5177,19 @@
     ]
   },
   {
+    "id": 2402,
+    "title": "Meeting Rooms III",
+    "title_slug": "meeting-rooms-iii",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Hash Table",
+      "Heap (Priority Queue)",
+      "Simulation",
+      "Sorting"
+    ]
+  },
+  {
     "id": 2414,
     "title": "Length of the Longest Alphabetical Continuous Substring",
     "title_slug": "length-of-the-longest-alphabetical-continuous-substring",
