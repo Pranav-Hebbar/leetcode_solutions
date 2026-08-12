@@ -120,6 +120,7 @@
 | 0136 | [Single Number](https://leetcode.com/problems/single-number) | Easy | `Array` `Bit Manipulation` |
 | 0138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer) | Medium | `Hash Table` `Linked List` |
 | 0139 | [Word Break](https://leetcode.com/problems/word-break) | Medium | `Array` `Brute-Force Search` `Dynamic Programming` `Hash Table` `Memoization` `String` `Trie` |
+| 0140 | [Word Break II](https://leetcode.com/problems/word-break-ii) | Hard | `Array` `Backtracking` `Dynamic Programming` `Hash Table` `Memoization` `String` `Trie` |
 | 0141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle) | Easy | `Floyd's Cycle Finding Algorithm` `Hash Table` `Linked List` `Two Pointers` |
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii) | Medium | `Floyd's Cycle Finding Algorithm` `Hash Table` `Linked List` `Two Pointers` |
 | 0143 | [Reorder List](https://leetcode.com/problems/reorder-list) | Medium | `Linked List` `Recursion` `Stack` `Two Pointers` |
