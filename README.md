@@ -114,6 +114,7 @@
 | 0129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | Medium | `Binary Tree` `Depth-First Search` `Tree` |
 | 0130 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions) | Medium | `Array` `Breadth-First Search` `Depth-First Search` `Matrix` `Union-Find` |
 | 0131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning) | Medium | `Backtracking` `Dynamic Programming` `String` |
+| 0132 | [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii) | Hard | `Dynamic Programming` `String` |
 | 0133 | [Clone Graph](https://leetcode.com/problems/clone-graph) | Medium | `Breadth-First Search` `Depth-First Search` `Graph Theory` `Hash Table` |
 | 0134 | [Gas Station](https://leetcode.com/problems/gas-station) | Medium | `Array` `Greedy` |
 | 0135 | [Candy](https://leetcode.com/problems/candy) | Hard | `Array` `Greedy` |
