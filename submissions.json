@@ -4560,6 +4560,17 @@
     ]
   },
   {
+    "id": 1547,
+    "title": "Minimum Cost to Cut a Stick",
+    "title_slug": "minimum-cost-to-cut-a-stick",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Sorting"
+    ]
+  },
+  {
     "id": 1578,
     "title": "Minimum Time to Make Rope Colorful",
     "title_slug": "minimum-time-to-make-rope-colorful",
