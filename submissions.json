@@ -4774,6 +4774,18 @@
     ]
   },
   {
+    "id": 1871,
+    "title": "Jump Game VII",
+    "title_slug": "jump-game-vii",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Prefix Sum",
+      "Sliding Window",
+      "String"
+    ]
+  },
+  {
     "id": 1877,
     "title": "Minimize Maximum Pair Sum in Array",
     "title_slug": "minimize-maximum-pair-sum-in-array",
