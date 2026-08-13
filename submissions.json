@@ -4224,6 +4224,17 @@
     ]
   },
   {
+    "id": 1306,
+    "title": "Jump Game III",
+    "title_slug": "jump-game-iii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Depth-First Search"
+    ]
+  },
+  {
     "id": 1312,
     "title": "Minimum Insertion Steps to Make a String Palindrome",
     "title_slug": "minimum-insertion-steps-to-make-a-string-palindrome",
