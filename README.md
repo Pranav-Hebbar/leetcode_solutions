@@ -324,6 +324,7 @@
 | 0763 | [Partition Labels](https://leetcode.com/problems/partition-labels) | Medium | `Greedy` `Hash Table` `String` `Two Pointers` |
 | 0767 | [Reorganize String](https://leetcode.com/problems/reorganize-string) | Medium | `Counting` `Greedy` `Hash Table` `Heap (Priority Queue)` `Sorting` `String` |
 | 0771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones) | Easy | `Hash Table` `String` |
+| 0778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water) | Hard | `Array` `Binary Search` `Breadth-First Search` `Depth-First Search` `Dijkstra's Algorithm` `Heap (Priority Queue)` `Matrix` `Minimax` `Union-Find` |
 | 0781 | [Rabbits in Forest](https://leetcode.com/problems/rabbits-in-forest) | Medium | `Array` `Greedy` `Hash Table` `Math` |
 | 0785 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite) | Medium | `Bipartite Graph` `Breadth-First Search` `Depth-First Search` `Graph Coloring` `Graph Theory` `Union-Find` |
 | 0788 | [Rotated Digits](https://leetcode.com/problems/rotated-digits) | Medium | `Dynamic Programming` `Math` |

@@ -3590,6 +3590,23 @@
     ]
   },
   {
+    "id": 778,
+    "title": "Swim in Rising Water",
+    "title_slug": "swim-in-rising-water",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Dijkstra's Algorithm",
+      "Heap (Priority Queue)",
+      "Matrix",
+      "Minimax",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 781,
     "title": "Rabbits in Forest",
     "title_slug": "rabbits-in-forest",
