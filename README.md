@@ -316,6 +316,7 @@
 | 0733 | [Flood Fill](https://leetcode.com/problems/flood-fill) | Easy | `Array` `Breadth-First Search` `Depth-First Search` `Matrix` |
 | 0735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision) | Medium | `Array` `Simulation` `Stack` |
 | 0739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures) | Medium | `Array` `Monotonic Stack` `Stack` |
+| 0743 | [Network Delay Time](https://leetcode.com/problems/network-delay-time) | Medium | `Breadth-First Search` `Depth-First Search` `Dijkstra's Algorithm` `Graph Theory` `Heap (Priority Queue)` `Shortest Path` |
 | 0744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | Easy | `Array` `Binary Search` |
 | 0746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs) | Easy | `Array` `Dynamic Programming` |
 | 0752 | [Open the Lock](https://leetcode.com/problems/open-the-lock) | Medium | `Array` `Bidirectional Search` `Breadth-First Search` `Hash Table` `String` |

@@ -3496,6 +3496,20 @@
     ]
   },
   {
+    "id": 743,
+    "title": "Network Delay Time",
+    "title_slug": "network-delay-time",
+    "difficulty": "Medium",
+    "skills": [
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Dijkstra's Algorithm",
+      "Graph Theory",
+      "Heap (Priority Queue)",
+      "Shortest Path"
+    ]
+  },
+  {
     "id": 744,
     "title": "Find Smallest Letter Greater Than Target",
     "title_slug": "find-smallest-letter-greater-than-target",
