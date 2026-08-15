@@ -4660,6 +4660,21 @@
     ]
   },
   {
+    "id": 1584,
+    "title": "Min Cost to Connect All Points",
+    "title_slug": "min-cost-to-connect-all-points",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Borůvka's Algorithm",
+      "Graph Theory",
+      "Kruskal's Algorithm",
+      "Minimum Spanning Tree",
+      "Prim's Algorithm",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 1631,
     "title": "Path With Minimum Effort",
     "title_slug": "path-with-minimum-effort",

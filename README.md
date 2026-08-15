@@ -419,6 +419,7 @@
 | 1547 | [Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick) | Hard | `Array` `Dynamic Programming` `Sorting` |
 | 1578 | [Minimum Time to Make Rope Colorful](https://leetcode.com/problems/minimum-time-to-make-rope-colorful) | Medium | `Array` `Dynamic Programming` `Greedy` `String` |
 | 1582 | [Special Positions in a Binary Matrix](https://leetcode.com/problems/special-positions-in-a-binary-matrix) | Easy | `Array` `Matrix` |
+| 1584 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points) | Medium | `Array` `Borůvka's Algorithm` `Graph Theory` `Kruskal's Algorithm` `Minimum Spanning Tree` `Prim's Algorithm` `Union-Find` |
 | 1631 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort) | Medium | `Array` `Binary Search` `Breadth-First Search` `Depth-First Search` `Dijkstra's Algorithm` `Heap (Priority Queue)` `Matrix` `Union-Find` |
 | 1653 | [Minimum Deletions to Make String Balanced](https://leetcode.com/problems/minimum-deletions-to-make-string-balanced) | Medium | `Dynamic Programming` `Stack` `String` |
 | 1665 | [Minimum Initial Energy to Finish Tasks](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks) | Hard | `Array` `Greedy` `Sorting` |
