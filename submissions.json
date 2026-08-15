@@ -4646,6 +4646,22 @@
     ]
   },
   {
+    "id": 1631,
+    "title": "Path With Minimum Effort",
+    "title_slug": "path-with-minimum-effort",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Search",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Dijkstra's Algorithm",
+      "Heap (Priority Queue)",
+      "Matrix",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 1653,
     "title": "Minimum Deletions to Make String Balanced",
     "title_slug": "minimum-deletions-to-make-string-balanced",
