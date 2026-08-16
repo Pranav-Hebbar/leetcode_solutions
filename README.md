@@ -327,6 +327,7 @@
 | 0778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water) | Hard | `Array` `Binary Search` `Breadth-First Search` `Depth-First Search` `Dijkstra's Algorithm` `Heap (Priority Queue)` `Matrix` `Minimax` `Union-Find` |
 | 0781 | [Rabbits in Forest](https://leetcode.com/problems/rabbits-in-forest) | Medium | `Array` `Greedy` `Hash Table` `Math` |
 | 0785 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite) | Medium | `Bipartite Graph` `Breadth-First Search` `Depth-First Search` `Graph Coloring` `Graph Theory` `Union-Find` |
+| 0787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops) | Medium | `Breadth-First Search` `Depth-First Search` `Dynamic Programming` `Graph Theory` `Heap (Priority Queue)` `Shortest Path` |
 | 0788 | [Rotated Digits](https://leetcode.com/problems/rotated-digits) | Medium | `Dynamic Programming` `Math` |
 | 0796 | [Rotate String](https://leetcode.com/problems/rotate-string) | Easy | `String` `String Matching` |
 | 0802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states) | Medium | `Breadth-First Search` `Depth-First Search` `Graph Theory` `Kosaraju's Algorithm` `Tarjan's SCC Algorithm` `Topological Sort` |
