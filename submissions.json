@@ -2287,6 +2287,23 @@
     ]
   },
   {
+    "id": 332,
+    "title": "Reconstruct Itinerary",
+    "title_slug": "reconstruct-itinerary",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Depth-First Search",
+      "Eulerian Circuit",
+      "Eulerian Path",
+      "Graph Theory",
+      "Heap (Priority Queue)",
+      "Semi-Eulerian Graph",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 337,
     "title": "House Robber III",
     "title_slug": "house-robber-iii",
