@@ -6850,5 +6850,15 @@
       "Depth-First Search",
       "Tree"
     ]
+  },
+  {
+    "id": 4020,
+    "title": "Elevator Requests I",
+    "title_slug": "elevator-requests-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Simulation"
+    ]
   }
 ]

@@ -620,3 +620,4 @@
 | 4010 | [Maximize Pair Strength Using GCD](https://leetcode.com/problems/maximize-pair-strength-using-gcd) | Easy | `Array` `Enumeration` `Math` `Number Theory` |
 | 4014 | [Minimum Total Price After Applying Discounts](https://leetcode.com/problems/minimum-total-price-after-applying-discounts) | Medium | `Array` `Greedy` `Sorting` `Two Pointers` |
 | 4015 | [Weighted Sum of a Tree](https://leetcode.com/problems/weighted-sum-of-a-tree) | Medium | `Array` `Depth-First Search` `Tree` |
+| 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | Easy | `Array` `Simulation` |
