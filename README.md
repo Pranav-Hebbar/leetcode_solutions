@@ -621,3 +621,4 @@
 | 4014 | [Minimum Total Price After Applying Discounts](https://leetcode.com/problems/minimum-total-price-after-applying-discounts) | Medium | `Array` `Greedy` `Sorting` `Two Pointers` |
 | 4015 | [Weighted Sum of a Tree](https://leetcode.com/problems/weighted-sum-of-a-tree) | Medium | `Array` `Depth-First Search` `Tree` |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | Easy | `Array` `Simulation` |
+| 4024 | [Nearest Available Drone](https://leetcode.com/problems/nearest-available-drone) | Easy | `Array` `Enumeration` |
