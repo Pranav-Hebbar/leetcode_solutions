@@ -622,3 +622,4 @@
 | 4015 | [Weighted Sum of a Tree](https://leetcode.com/problems/weighted-sum-of-a-tree) | Medium | `Array` `Depth-First Search` `Tree` |
 | 4020 | [Elevator Requests I](https://leetcode.com/problems/elevator-requests-i) | Easy | `Array` `Simulation` |
 | 4024 | [Nearest Available Drone](https://leetcode.com/problems/nearest-available-drone) | Easy | `Array` `Enumeration` |
+| 4026 | [Maximum Gap Between Stations](https://leetcode.com/problems/maximum-gap-between-stations) | Medium | `Greedy` `String` `Two Pointers` |
