@@ -2270,6 +2270,23 @@
     ]
   },
   {
+    "id": 329,
+    "title": "Longest Increasing Path in a Matrix",
+    "title_slug": "longest-increasing-path-in-a-matrix",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Depth-First Search",
+      "Directed Acyclic Graph",
+      "Dynamic Programming",
+      "Graph Theory",
+      "Matrix",
+      "Memoization",
+      "Topological Sort"
+    ]
+  },
+  {
     "id": 337,
     "title": "House Robber III",
     "title_slug": "house-robber-iii",
