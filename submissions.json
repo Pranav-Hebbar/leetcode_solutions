@@ -4191,6 +4191,20 @@
     ]
   },
   {
+    "id": 1048,
+    "title": "Longest String Chain",
+    "title_slug": "longest-string-chain",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Hash Table",
+      "Sorting",
+      "String",
+      "Two Pointers"
+    ]
+  },
+  {
     "id": 1049,
     "title": "Last Stone Weight II",
     "title_slug": "last-stone-weight-ii",
