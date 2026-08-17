@@ -3285,6 +3285,19 @@
     ]
   },
   {
+    "id": 673,
+    "title": "Number of Longest Increasing Subsequence",
+    "title_slug": "number-of-longest-increasing-subsequence",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Binary Indexed Tree",
+      "Dynamic Programming",
+      "Longest Increasing Subsequence",
+      "Segment Tree"
+    ]
+  },
+  {
     "id": 680,
     "title": "Valid Palindrome II",
     "title_slug": "valid-palindrome-ii",
