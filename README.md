@@ -38,6 +38,7 @@
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position) | Easy | `Array` `Binary Search` |
 | 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | Medium | `Array` `Hash Table` `Matrix` |
 | 0037 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver) | Hard | `Algorithm X` `Array` `Backtracking` `Dancing Links` `Hash Table` `Matrix` |
+| 0038 | [Count and Say](https://leetcode.com/problems/count-and-say) | Medium | `String` |
 | 0039 | [Combination Sum](https://leetcode.com/problems/combination-sum) | Medium | `Array` `Backtracking` |
 | 0040 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii) | Medium | `Array` `Backtracking` |
 | 0041 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive) | Hard | `Array` `Hash Table` |
