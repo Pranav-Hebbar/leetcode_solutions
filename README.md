@@ -637,3 +637,4 @@
 | 4021 | [Minimum Operations to Make a Rotated Palindrome I](https://leetcode.com/problems/minimum-operations-to-make-a-rotated-palindrome-i) | Medium | `Enumeration` `Math` `String` |
 | 4024 | [Nearest Available Drone](https://leetcode.com/problems/nearest-available-drone) | Easy | `Array` `Enumeration` |
 | 4026 | [Maximum Gap Between Stations](https://leetcode.com/problems/maximum-gap-between-stations) | Medium | `Greedy` `String` `Two Pointers` |
+| 4030 | [Check ASCII Palindromic](https://leetcode.com/problems/check-ascii-palindromic) | Easy | `Bit Manipulation` `String` `Two Pointers` |
