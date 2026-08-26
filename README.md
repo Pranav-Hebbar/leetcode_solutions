@@ -148,6 +148,7 @@
 | 0171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number) | Easy | `Math` `String` |
 | 0172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes) | Medium | `Math` |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator) | Medium | `Binary Search Tree` `Binary Tree` `Design` `Iterator` `Stack` `Tree` |
+| 0174 | [Dungeon Game](https://leetcode.com/problems/dungeon-game) | Hard | `Array` `Dynamic Programming` `Matrix` |
 | 0179 | [Largest Number](https://leetcode.com/problems/largest-number) | Medium | `Array` `Greedy` `Sorting` `String` |
 | 0188 | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv) | Hard | `Array` `Dynamic Programming` |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array) | Medium | `Array` `Math` `Two Pointers` |

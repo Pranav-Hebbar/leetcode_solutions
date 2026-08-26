@@ -1568,6 +1568,17 @@
     ]
   },
   {
+    "id": 174,
+    "title": "Dungeon Game",
+    "title_slug": "dungeon-game",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ]
+  },
+  {
     "id": 179,
     "title": "Largest Number",
     "title_slug": "largest-number",
