@@ -5267,6 +5267,15 @@
     ]
   },
   {
+    "id": 2058,
+    "title": "Find the Minimum and Maximum Number of Nodes Between Critical Points",
+    "title_slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+    "difficulty": "Medium",
+    "skills": [
+      "Linked List"
+    ]
+  },
+  {
     "id": 2064,
     "title": "Minimized Maximum of Products Distributed to Any Store",
     "title_slug": "minimized-maximum-of-products-distributed-to-any-store",
