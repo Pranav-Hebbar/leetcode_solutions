@@ -5297,6 +5297,16 @@
     ]
   },
   {
+    "id": 2091,
+    "title": "Removing Minimum and Maximum From Array",
+    "title_slug": "removing-minimum-and-maximum-from-array",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy"
+    ]
+  },
+  {
     "id": 2095,
     "title": "Delete the Middle Node of a Linked List",
     "title_slug": "delete-the-middle-node-of-a-linked-list",
