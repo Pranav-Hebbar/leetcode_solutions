@@ -600,6 +600,7 @@
 | 3862 | [Find the Smallest Balanced Index](https://leetcode.com/problems/find-the-smallest-balanced-index) | Medium | `Array` `Prefix Sum` |
 | 3866 | [First Unique Even Element](https://leetcode.com/problems/first-unique-even-element) | Easy | `Array` `Counting` `Hash Table` |
 | 3867 | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs) | Medium | `Array` `Math` `Number Theory` `Simulation` `Sorting` `Two Pointers` |
+| 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | Easy | `Array` `Math` |
 | 3880 | [Minimum Absolute Difference Between Two Values](https://leetcode.com/problems/minimum-absolute-difference-between-two-values) | Easy | `Array` `Enumeration` |
 | 3889 | [Mirror Frequency Distance](https://leetcode.com/problems/mirror-frequency-distance) | Medium | `Counting` `Hash Table` `String` |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color) | Easy | `Math` `Simulation` `String` |
