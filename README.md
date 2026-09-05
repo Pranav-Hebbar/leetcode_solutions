@@ -609,6 +609,7 @@
 | 3898 | [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex) | Easy | `Array` `Graph Theory` `Matrix` |
 | 3899 | [Angles of a Triangle](https://leetcode.com/problems/angles-of-a-triangle) | Medium | `Array` `Geometry` `Math` |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i) | Easy | `Array` `Prefix Sum` |
+| 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii) | Medium | `Array` `Prefix Sum` |
 | 3908 | [Valid Digit Number](https://leetcode.com/problems/valid-digit-number) | Easy | `Math` |
 | 3909 | [Compare Sums of Bitonic Parts](https://leetcode.com/problems/compare-sums-of-bitonic-parts) | Medium | `Array` |
 | 3912 | [Valid Elements in an Array](https://leetcode.com/problems/valid-elements-in-an-array) | Easy | `Array` |
