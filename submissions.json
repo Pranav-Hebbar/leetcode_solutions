@@ -3780,6 +3780,16 @@
     ]
   },
   {
+    "id": 836,
+    "title": "Rectangle Overlap",
+    "title_slug": "rectangle-overlap",
+    "difficulty": "Easy",
+    "skills": [
+      "Geometry",
+      "Math"
+    ]
+  },
+  {
     "id": 846,
     "title": "Hand of Straights",
     "title_slug": "hand-of-straights",
