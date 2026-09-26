@@ -5526,6 +5526,21 @@
     ]
   },
   {
+    "id": 2343,
+    "title": "Query Kth Smallest Trimmed Number",
+    "title_slug": "query-kth-smallest-trimmed-number",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Divide and Conquer",
+      "Heap (Priority Queue)",
+      "Quickselect",
+      "Radix Sort",
+      "Sorting",
+      "String"
+    ]
+  },
+  {
     "id": 2348,
     "title": "Number of Zero-Filled Subarrays",
     "title_slug": "number-of-zero-filled-subarrays",

@@ -495,6 +495,7 @@
 | 2220 | [Minimum Bit Flips to Convert Number](https://leetcode.com/problems/minimum-bit-flips-to-convert-number) | Easy | `Bit Manipulation` |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | Easy | `Math` |
 | 2251 | [Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom) | Hard | `Array` `Binary Search` `Hash Table` `Ordered Set` `Prefix Sum` `Sorting` |
+| 2343 | [Query Kth Smallest Trimmed Number](https://leetcode.com/problems/query-kth-smallest-trimmed-number) | Medium | `Array` `Divide and Conquer` `Heap (Priority Queue)` `Quickselect` `Radix Sort` `Sorting` `String` |
 | 2348 | [Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays) | Medium | `Array` `Math` |
 | 2396 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number) | Medium | `Brainteaser` `Math` `Two Pointers` |
 | 2402 | [Meeting Rooms III](https://leetcode.com/problems/meeting-rooms-iii) | Hard | `Array` `Hash Table` `Heap (Priority Queue)` `Simulation` `Sorting` |
