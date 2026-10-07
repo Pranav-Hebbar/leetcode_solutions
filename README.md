@@ -345,6 +345,7 @@
 | 0836 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap) | Easy | `Geometry` `Math` |
 | 0846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights) | Medium | `Array` `Greedy` `Hash Table` `Sorting` |
 | 0853 | [Car Fleet](https://leetcode.com/problems/car-fleet) | Medium | `Array` `Monotonic Stack` `Sorting` `Stack` |
+| 0856 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses) | Medium | `Bracket Sequences` `Stack` `String` |
 | 0860 | [Lemonade Change](https://leetcode.com/problems/lemonade-change) | Easy | `Array` `Greedy` |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix) | Easy | `Array` `Matrix` `Simulation` |
 | 0868 | [Binary Gap](https://leetcode.com/problems/binary-gap) | Easy | `Bit Manipulation` |

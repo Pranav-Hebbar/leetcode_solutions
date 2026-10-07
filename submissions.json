@@ -3850,6 +3850,17 @@
     ]
   },
   {
+    "id": 856,
+    "title": "Score of Parentheses",
+    "title_slug": "score-of-parentheses",
+    "difficulty": "Medium",
+    "skills": [
+      "Bracket Sequences",
+      "Stack",
+      "String"
+    ]
+  },
+  {
     "id": 860,
     "title": "Lemonade Change",
     "title_slug": "lemonade-change",
