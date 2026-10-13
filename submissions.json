@@ -6510,6 +6510,17 @@
     ]
   },
   {
+    "id": 3727,
+    "title": "Maximum Alternating Sum of Squares",
+    "title_slug": "maximum-alternating-sum-of-squares",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  {
     "id": 3731,
     "title": "Find Missing Elements",
     "title_slug": "find-missing-elements",
