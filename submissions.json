@@ -5874,6 +5874,18 @@
     ]
   },
   {
+    "id": 2913,
+    "title": "Subarrays Distinct Element Sum of Squares I",
+    "title_slug": "subarrays-distinct-element-sum-of-squares-i",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Binary Indexed Tree",
+      "Hash Table",
+      "Segment Tree"
+    ]
+  },
+  {
     "id": 2946,
     "title": "Matrix Similarity After Cyclic Shifts",
     "title_slug": "matrix-similarity-after-cyclic-shifts",
