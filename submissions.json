@@ -5667,6 +5667,16 @@
     ]
   },
   {
+    "id": 2409,
+    "title": "Count Days Spent Together",
+    "title_slug": "count-days-spent-together",
+    "difficulty": "Easy",
+    "skills": [
+      "Math",
+      "String"
+    ]
+  },
+  {
     "id": 2414,
     "title": "Length of the Longest Alphabetical Continuous Substring",
     "title_slug": "length-of-the-longest-alphabetical-continuous-substring",
