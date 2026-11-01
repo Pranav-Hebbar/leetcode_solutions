@@ -345,6 +345,7 @@
 | 0822 | [Card Flipping Game](https://leetcode.com/problems/card-flipping-game) | Medium | `Array` `Hash Table` |
 | 0836 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap) | Easy | `Geometry` `Math` |
 | 0846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights) | Medium | `Array` `Greedy` `Hash Table` `Sorting` |
+| 0849 | [Maximize Distance to Closest Person](https://leetcode.com/problems/maximize-distance-to-closest-person) | Medium | `Array` |
 | 0853 | [Car Fleet](https://leetcode.com/problems/car-fleet) | Medium | `Array` `Monotonic Stack` `Sorting` `Stack` |
 | 0856 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses) | Medium | `Bracket Sequences` `Stack` `String` |
 | 0860 | [Lemonade Change](https://leetcode.com/problems/lemonade-change) | Easy | `Array` `Greedy` |

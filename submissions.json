@@ -3848,6 +3848,15 @@
     ]
   },
   {
+    "id": 849,
+    "title": "Maximize Distance to Closest Person",
+    "title_slug": "maximize-distance-to-closest-person",
+    "difficulty": "Medium",
+    "skills": [
+      "Array"
+    ]
+  },
+  {
     "id": 853,
     "title": "Car Fleet",
     "title_slug": "car-fleet",
