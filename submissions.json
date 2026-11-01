@@ -2803,6 +2803,16 @@
     ]
   },
   {
+    "id": 453,
+    "title": "Minimum Moves to Equal Array Elements",
+    "title_slug": "minimum-moves-to-equal-array-elements",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 455,
     "title": "Assign Cookies",
     "title_slug": "assign-cookies",
