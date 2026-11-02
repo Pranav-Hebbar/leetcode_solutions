@@ -2859,6 +2859,17 @@
     ]
   },
   {
+    "id": 462,
+    "title": "Minimum Moves to Equal Array Elements II",
+    "title_slug": "minimum-moves-to-equal-array-elements-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Math",
+      "Sorting"
+    ]
+  },
+  {
     "id": 463,
     "title": "Island Perimeter",
     "title_slug": "island-perimeter",
