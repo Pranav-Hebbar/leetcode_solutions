@@ -6595,6 +6595,16 @@
     ]
   },
   {
+    "id": 3736,
+    "title": "Minimum Moves to Equal Array Elements III",
+    "title_slug": "minimum-moves-to-equal-array-elements-iii",
+    "difficulty": "Easy",
+    "skills": [
+      "Array",
+      "Math"
+    ]
+  },
+  {
     "id": 3737,
     "title": "Count Subarrays With Majority Element I",
     "title_slug": "count-subarrays-with-majority-element-i",
