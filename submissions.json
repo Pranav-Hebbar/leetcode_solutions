@@ -5291,6 +5291,17 @@
     ]
   },
   {
+    "id": 1944,
+    "title": "Number of Visible People in a Queue",
+    "title_slug": "number-of-visible-people-in-a-queue",
+    "difficulty": "Hard",
+    "skills": [
+      "Array",
+      "Monotonic Stack",
+      "Stack"
+    ]
+  },
+  {
     "id": 1945,
     "title": "Sum of Digits of String After Convert",
     "title_slug": "sum-of-digits-of-string-after-convert",
