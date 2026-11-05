@@ -419,6 +419,7 @@
 | 1356 | [Sort Integers by The Number of 1 Bits](https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits) | Easy | `Array` `Bit Manipulation` `Counting` `Sorting` |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters) | Medium | `Hash Table` `Sliding Window` `String` |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number) | Easy | `Array` `Counting Sort` `Hash Table` `Sorting` |
+| 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays) | Easy | `Array` `Binary Search` `Sorting` `Two Pointers` |
 | 1386 | [Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation) | Medium | `Array` `Bit Manipulation` `Greedy` `Hash Table` |
 | 1390 | [Four Divisors](https://leetcode.com/problems/four-divisors) | Medium | `Array` `Math` `Prime Factorization` `Sieve Theory` |
 | 1405 | [Longest Happy String](https://leetcode.com/problems/longest-happy-string) | Medium | `Greedy` `Heap (Priority Queue)` `String` |
