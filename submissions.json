@@ -4497,6 +4497,20 @@
     ]
   },
   {
+    "id": 1267,
+    "title": "Count Servers that Communicate",
+    "title_slug": "count-servers-that-communicate",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Breadth-First Search",
+      "Counting",
+      "Depth-First Search",
+      "Matrix",
+      "Union-Find"
+    ]
+  },
+  {
     "id": 1277,
     "title": "Count Square Submatrices with All Ones",
     "title_slug": "count-square-submatrices-with-all-ones",
