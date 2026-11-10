@@ -6523,6 +6523,16 @@
     ]
   },
   {
+    "id": 3693,
+    "title": "Climbing Stairs II",
+    "title_slug": "climbing-stairs-ii",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  {
     "id": 3697,
     "title": "Compute Decimal Representation",
     "title_slug": "compute-decimal-representation",
