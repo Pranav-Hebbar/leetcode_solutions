@@ -4899,6 +4899,18 @@
     ]
   },
   {
+    "id": 1524,
+    "title": "Number of Sub-arrays With Odd Sum",
+    "title_slug": "number-of-sub-arrays-with-odd-sum",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Dynamic Programming",
+      "Math",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 1535,
     "title": "Find the Winner of an Array Game",
     "title_slug": "find-the-winner-of-an-array-game",
