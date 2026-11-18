@@ -6006,6 +6006,15 @@
     ]
   },
   {
+    "id": 2914,
+    "title": "Minimum Number of Changes to Make Binary String Beautiful",
+    "title_slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
+    "difficulty": "Medium",
+    "skills": [
+      "String"
+    ]
+  },
+  {
     "id": 2946,
     "title": "Matrix Similarity After Cyclic Shifts",
     "title_slug": "matrix-similarity-after-cyclic-shifts",
