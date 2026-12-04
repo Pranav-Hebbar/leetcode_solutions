@@ -646,6 +646,7 @@
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | Easy | `Array` `Math` |
 | 3876 | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii) | Medium | `Array` `Math` |
 | 3880 | [Minimum Absolute Difference Between Two Values](https://leetcode.com/problems/minimum-absolute-difference-between-two-values) | Easy | `Array` `Enumeration` |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | Easy | `String` `Two Pointers` |
 | 3889 | [Mirror Frequency Distance](https://leetcode.com/problems/mirror-frequency-distance) | Medium | `Counting` `Hash Table` `String` |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color) | Easy | `Math` `Simulation` `String` |
 | 3895 | [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances) | Medium | `Array` `Math` |
