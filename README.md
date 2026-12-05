@@ -584,6 +584,7 @@
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits) | Easy | `Math` `Sorting` |
 | 3546 | [Equal Sum Grid Partition I](https://leetcode.com/problems/equal-sum-grid-partition-i) | Medium | `Array` `Enumeration` `Matrix` `Prefix Sum` |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index) | Easy | `Array` `Math` |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | Medium | `Simulation` `Stack` `String` |
 | 3577 | [Count the Number of Computer Unlocking Permutations](https://leetcode.com/problems/count-the-number-of-computer-unlocking-permutations) | Medium | `Array` `Brainteaser` `Combinatorics` `Math` |
 | 3583 | [Count Special Triplets](https://leetcode.com/problems/count-special-triplets) | Medium | `Array` `Counting` `Hash Table` |
 | 3606 | [Coupon Code Validator](https://leetcode.com/problems/coupon-code-validator) | Easy | `Array` `Hash Table` `Sorting` `String` |
