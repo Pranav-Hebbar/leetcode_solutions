@@ -5522,6 +5522,17 @@
     ]
   },
   {
+    "id": 2086,
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "title_slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
+    "skills": [
+      "Dynamic Programming",
+      "Greedy",
+      "String"
+    ]
+  },
+  {
     "id": 2089,
     "title": "Find Target Indices After Sorting Array",
     "title_slug": "find-target-indices-after-sorting-array",
