@@ -5761,6 +5761,16 @@
     ]
   },
   {
+    "id": 2256,
+    "title": "Minimum Average Difference",
+    "title_slug": "minimum-average-difference",
+    "difficulty": "Medium",
+    "skills": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  {
     "id": 2343,
     "title": "Query Kth Smallest Trimmed Number",
     "title_slug": "query-kth-smallest-trimmed-number",
